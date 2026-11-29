@@ -416,6 +416,8 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-11-29 [GeoServer ― 管理者乗っ取りにつながる欠陥2件が悪用](posts/2026-11-29-geoserver-cve-2026-120705-129243-wfs-stored-query-exploited.md)
+- 2026-11-29 [WP Rocket ― 認証なしでPHPを書き込まれる欠陥が悪用](posts/2026-11-29-wp-rocket-cve-2026-125812-unauthenticated-rce-exploited.md)
 - 2026-11-27 [Drupal ― インストーラーを使ったサイト乗っ取りが悪用された](posts/2026-11-27-drupal-installer-fail2install-cve-2026-132165-exploited.md)
 - 2026-11-27 [Mitel MiCollab ― 会議機能の欠陥が修正公開前から悪用](posts/2026-11-27-mitel-micollab-awv-cve-2026-133323-exploited.md)
 - 2026-11-23 [Ghostscript ― アップロードや印刷を経てコマンドを実行される欠陥を実証](posts/2026-11-23-ghostscript-upload2shell-cve-2026-125396-dsafer-bypass.md)
