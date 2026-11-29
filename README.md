@@ -260,6 +260,8 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-11-29 [College Board ― アカウント作成と財政援助申請のシステムに侵入された](posts/2026-11-29-college-board-account-signup-css-profile-intrusion.md)
+- 2026-11-29 [Q-Dir・DesktopOK ― 公式サイトの配布物がRAT入りに差し替えられた](posts/2026-11-29-softwareok-q-dir-desktopok-installer-tampering-python-rat.md)
 - 2026-11-28 [1Password ― 社員のGitHubアカウント経由で顧客情報が盗まれた](posts/2026-11-28-1password-employee-github-account-backend-malicious-code.md)
 - 2026-11-28 [Check Point管理サーバー ― 侵入され、設定や内部認証局のファイルを盗まれた](posts/2026-11-28-greynoise-gt13-check-point-management-servers-campaign.md)
 - 2026-11-28 [Hex.pm ― 認証前の脆弱性を突かれ、Webサーバーでコマンドを実行された](posts/2026-11-28-hexpm-erlang-term-struct-deserialization-rce-breach.md)
