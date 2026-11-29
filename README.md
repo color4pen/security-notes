@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-11-29 [ビックカメラ ― 一部システムへの侵入で顧客情報漏えいのおそれ](posts/2026-11-29-biccamera-group-system-intrusion-customer-data.md)
+- 2026-11-29 [フェリシモ ― メール配信と過去のサービスのシステムに不正アクセス](posts/2026-11-29-felissimo-mail-delivery-legacy-service-system-breach.md)
+- 2026-11-29 [GMOペパボ ― ロリポップ！の顧客情報がデータ分析基盤から持ち出された](posts/2026-11-29-gmo-pepabo-lolipop-data-analytics-platform-exfiltration.md)
+- 2026-11-29 [沖縄総合事務局 ― Microsoft 365のメールボックスに不正アクセス](posts/2026-11-29-okinawa-general-bureau-m365-mailbox-unauthorized-access.md)
+- 2026-11-29 [ZOZO ― 開発環境の脆弱性を起点に本番環境まで不正アクセス](posts/2026-11-29-zozo-dev-environment-vuln-production-intrusion.md)
 - 2026-11-28 [大丸松坂屋百貨店 ― 通販サイトのアドレス帳機能に不正アクセス](posts/2026-11-28-daimaru-matsuzakaya-online-store-address-book-download-leak.md)
 - 2026-11-28 [文部科学省 ― 政府調達情報システムのサーバーに不正アクセス](posts/2026-11-28-mext-government-procurement-system-server-intrusion.md)
 - 2026-11-28 [ミンカブ ― 「みんかぶ」と資産管理サービスに不正アクセス](posts/2026-11-28-minkabu-asset-planner-unauthorized-access.md)
