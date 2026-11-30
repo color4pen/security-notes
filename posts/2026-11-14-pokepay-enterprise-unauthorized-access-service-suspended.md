@@ -1,7 +1,7 @@
 ---
 title: "ポケットチェンジ「Pokepay」 ― 不正アクセスで地域通貨などの決済基盤を停止"
 date: 2026-11-14
-updated: 2026-11-20
+updated: 2026-11-30
 region: domestic
 status: ongoing
 issue: 182
@@ -33,6 +33,7 @@ description: "独自電子マネー基盤「Pokepay（Enterprise）」が不正�
 - 【2026-11-20追記】侵入経路：10月26日のPocketChange社内業務システム（他社製品）の脆弱性悪用と、11月13日の運用システムへの不正アクセスで漏えいした認証情報などをもとに、11月14日にPokepay（Enterprise）旧環境の監視システムへ侵入された（ポケットチェンジ 11月19日発表。脆弱性の製品名は未公表）。
 - 【2026-11-20追記】漏えいの範囲：Pokepay（Enterprise）利用者最大116,361件（電話番号等の一部）と加盟店最大820件（口座情報を含む）など。利用者の情報も対象に含まれた（同）。
 - 【2026-11-20追記】金銭被害：不正アクセスに起因する不正な取引は現時点で確認されていない（同）。
+- 【2026-11-30追記】渋谷区は11月27日、デジタル地域通貨「ハチペイ」の基盤システムへの不正アクセスについての報告を公表した。停止期間は11月14日20時ごろから15日20時まで（クレジットカードチャージは16日11時まで）で、現在は全サービスが復旧している。現時点で、ハチペイの利用者と加盟店の個人情報の漏えい・流出は確認されていないとした。再発防止策として、外部専門家と連携した情報管理・運用体制の抜本的な見直し、不正アクセス監視の強化、システムの安全性確保を挙げ、区としてもセキュリティ対策のさらなる強化を求めていくとしている（[渋谷区](https://www.city.shibuya.tokyo.jp/jigyosha/shoko-rodo-sodan/chiiki-tsuka/hachipay_oshirase.html)）。
 
 ### わかっていないこと
 
@@ -67,6 +68,7 @@ description: "独自電子マネー基盤「Pokepay（Enterprise）」が不正�
 | 2026-11-17 | 北区が、申込情報漏えいの可能性がある加盟店を801店舗と発表（【2026-11-18追記】） | 同 |
 | 2026-11-18 | クレジットカードチャージ、BankPayチャージなど外部連携機能を再開し、全機能が通常どおり利用可能に（第4報）（【2026-11-18夕追記】） | [Pokepay 第4報](https://pokepay.jp/ja/entries/145) |
 | 2026-11-18 16:00時点 | 北区が、ほくペイの銀行口座チャージを再開し全面復旧と告知。口座は再登録が必要（【2026-11-18夕追記】） | [北区](https://www.city.kita.lg.jp/business/industry/1011327/1027058.html) |
+| 2026-11-27 | 渋谷区が、ハチペイの停止・復旧の経緯と、利用者・加盟店の個人情報の漏えいは確認されていないことを公表（【2026-11-30追記】） | [渋谷区](https://www.city.shibuya.tokyo.jp/jigyosha/shoko-rodo-sodan/chiiki-tsuka/hachipay_oshirase.html) |
 | 2026-10-26〜27 | PocketChangeの社内業務システム（他社製品）の脆弱性を突いた不正アクセスが発生、27日に確認して停止（11月19日発表で判明）（【2026-11-20追記】） | [ポケットチェンジ 11/19](https://about.pocket-change.jp/news/2026-unauthorized-access-notice) |
 | 2026-11-13〜15 | 13日にPocketChange運用システムへの不正アクセスを検知、14日に漏えいした認証情報などでPokepay（Enterprise）旧環境の監視システムへ侵入、15日に侵入経路・手段を特定し、10月の不正アクセスによる漏えいも判明（【2026-11-20追記】） | 同 |
 | 2026-11-17 | PocketChangeを全面停止（【2026-11-20追記】） | 同 |
@@ -108,3 +110,4 @@ description: "独自電子マネー基盤「Pokepay（Enterprise）」が不正�
 - [NewsDigest「『Pokepay』が大半のサービス再開 14日20時から不正アクセスのため停止」（2026-11-15）](https://newsdigest.jp/news/54824111-abb7-417b-9a40-1d780273b4ee)
 - [ポケットチェンジ「当社システムへの不正アクセスに関するお詫びとご報告」（2026-11-19）](https://about.pocket-change.jp/news/2026-unauthorized-access-notice)
 - [NHKニュース「「ポケットチェンジ」パスポート番号2万件余流出」（2026-11-20）](https://news.web.nhk/newsweb/na/nd-20261120de78976)
+- [渋谷区「渋谷区デジタル地域通貨「ハチペイ」サービスへの不正アクセスについて」（2026-11-27）](https://www.city.shibuya.tokyo.jp/jigyosha/shoko-rodo-sodan/chiiki-tsuka/hachipay_oshirase.html)

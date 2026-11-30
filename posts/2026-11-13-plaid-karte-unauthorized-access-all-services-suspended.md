@@ -1,7 +1,7 @@
 ---
 title: "プレイド「KARTE」 ― 不正アクセスを検知し全機能を停止"
 date: 2026-11-13
-updated: 2026-11-29
+updated: 2026-11-30
 region: domestic
 status: ongoing
 issue: 169
@@ -98,6 +98,11 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 - 【2026-11-29追記】Peach Aviationの11月26日の公式発表（PDF）を確認した。KARTEは2019年8月1日〜2025年8月31日にウェブサイトでの案内などに使っていたもので、プレイドでの不正アクセス検知は11月13日、プレイドからの漏えい確定報告は11月17日。対象は最大約944万件（のべ件数）で、2019〜2023年ごろに使っていたデータの氏名・生年月日・郵便番号・住所・電話番号・メールアドレス。カード情報・パスポート情報は含まない。本来削除されるべきデータがプレイドの「人的オペレーションおよび管理の不備」で残っていたとし、Peachはバックアップ・ログを含む全データの速やかな完全消去と消去証明書の提出を求めている。個人情報保護委員会へは報告済み（[Peach（PDF）](https://www.flypeach.com/application/files/2417/9567/2811/20261126_INFO_JP.pdf)）。11月28日の追記で「報道で確認」としていた内容は、公式発表でも同じだった。
 - 【2026-11-29追記】しまむらは11月27日の第二報で、プレイドの追加調査（11月24日）により会員番号約5万件の漏えいが新たに判明したと発表した。会員番号は他の漏えい情報とは紐づけられない独立したデータで、ログインにはメールアドレスとパスワードが必要なため会員番号だけではログインできないとしている。会員情報約700万件（生年月日・性別・都道府県・郵便番号）と家族の情報約5万件（子どもの生年月）は第一報のとおり。プレイドからは調査は終了し、これ以上の漏えいはないとの報告を受けたという。対象者へのメールは11月27日9時までに送った（[しまむら 第二報（PDF）](https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf)）。
 - 【2026-11-29追記】スタディストは11月26日の第三報で、プレイドから受け取った詳細データで対象者と項目が確定したとし、漏えいした項目をメールアドレス、ユーザーID、メール最終開封日・最終クリック日、最終ダウンロード資料、最終登録イベント名と公表した。第一報で可能性があるとしていた氏名は含まれていなかった。11月25日から個別連絡を始め、個人情報保護委員会へのプレイドとの連名報告にも申し込んだ（[スタディスト 第三報](https://studist.jp/news/news_20261126)）。
+- 【2026-11-30追記】取りこぼし分：11月24日の利用企業の公表として、マイナビ（マイナビウエディング147,185件〈氏名・メールアドレス・電話番号〉、MATCHBOX 122,685件〈氏名・年齢・都道府県〉、マイナビ学生の窓口6,871件、マイナビ看護学生4,643件、マイナビバイト66件。いずれも漏えいの可能性の最大件数）、TENTIAL（重複除外124,348人。顧客識別番号とメールアドレス・電話番号16,011件、年齢・生年月日・性別113,226件）、永谷園（「永谷園アプリ」の会員ID・アンケート回答 最大約4.6万件）、山形銀行（マネーフォワードエックスの「Mikatano」経由でメールアドレス87件・固有識別子109件）がある。東宝は同日の続報で、「TOHO-ONE」会員の会員番号・年代・都道府県・性別の流出を3,470,217件と確定した（[マイナビ](https://www.mynavi.jp/topics/post_55321.html)、[TENTIAL](https://corp.tential.jp/news/20261124001/)、[永谷園](https://www.nagatanien.co.jp/a.php?id=2128)、[山形銀行（PDF）](https://www.yamagatabank.co.jp/release/pdf/3456.pdf)、[東宝 続報（PDF）](https://www.toho.co.jp/company/2026/1124-pr-1.pdf)）。
+- 【2026-11-30追記】取りこぼし分：11月25日には、ミスターマックス・ホールディングス（MrMaxアプリ・オンラインストア会員の会員ID・氏名・メールアドレス・電話番号・住所 最大1,806,330件）、パルシステム（組合員番号・配達事業所名・誕生月・性別・ニックネームなど計1,997,972件。氏名・住所・連絡先は連携していない）、ジェーシービー（「MyJCB」の案内識別用の社内管理コード値 最大約15万件）、かんぽ生命（内部管理番号 最大約6万件）、ラ・ポンテ（2023年2〜7月にフィットちゃんランドセルのカタログを請求した33,222件）、横浜信用金庫（Mikatano経由の固有識別子184件、うちメールアドレスを含むもの109先）、医学書院（暗号化されたユーザー識別子 最大40件程度と行動ログ）、東北電力（チャットメッセージ4件〈最大8,527件中〉と「よりそうeねっと」の内部管理ID 50件〈最大2,533件中〉）が公表した（[ミスターマックス・ホールディングス（PDF）](https://www.mrmaxhd.co.jp/release/upload/20261125_release.pdf)、[パルシステム](https://information.pal-system.co.jp/press/20261125-incident/)、[ジェーシービー（PDF）](https://www.jcb.co.jp/release/pdf/oshirase_20261125.pdf)、[かんぽ生命（PDF）](https://www.jp-life.japanpost.jp/information/assets/pdf/2026/1125pr-03.pdf)、[ラ・ポンテ](https://www.fit-chan.com/support/news/info/2724/)、[横浜信用金庫（PDF）](https://www.yokoshin.co.jp/_kojin/pdf/20261125_oshirase2.pdf)、[医学書院](https://www.igaku-shoin.co.jp/news/y2026/1125)、[東北電力（PDF）](https://www.tohoku-epco.co.jp/news/normal/__icsFiles/afieldfile/2026/11/25/1249387.pdf)）。
+- 【2026-11-30追記】11月26日の公表として、ニューバランスジャパン（公式オンラインストア会員の顧客番号・性別・生年月日・最終購入商品名 最大約374万件、ハッシュ化したメールアドレス約12万件）、集英社（ジャンプキャラクターズストア会員の生年月日707,852件・性別707,681件と、3サービスの管理用符号 最大計64,686件）、PIVOT（固有識別子・年齢・性別 最大195,365件）、スヴェンソン（メールアドレス・電話番号・住所・生年月日など140,949件）、三菱地所（update!MARUNOUCHI for workers 22,798件、NEW PORTデリバリープラットフォームの氏名・メールアドレス15,548件、みなとみらいポイントアプリの内部ID 60,000件など8サービス）、SmartHR（2026年2月まで利用。メールアドレス561件とハッシュ化したメールアドレス60,000件）、ビーグリー（「まんが王国」の識別子 最大29,864件、うち漏洩確認20件）がある。ワールドは同日の更新で、「ワールド オンラインストア」の対象を最大932万件（会員ID・会員証番号・メールアドレスの一部・ニックネームなど。メールアドレスは約131万件）に広げた（[ニューバランスジャパン](https://company.newbalance.jp/press/2026/p-74134)、[集英社（PDF）](https://www.shueisha.co.jp/wp-content/uploads/2026/11/20261126.pdf)、[PIVOT](https://pivot.inc/news/7105/)、[スヴェンソン](https://www.mens-svenson.net/information/20261126-1/)、[三菱地所（PDF）](https://www.mec.co.jp/news/notice_detail/mec/261126.pdf)、[SmartHR](https://smarthr.co.jp/news/info/20261126/)、[ビーグリー](https://www.beaglee.com/news/info/2026/11/9974/)、[ワールド（11月26日更新）](https://corp.world.co.jp/news/company/2026/15602/)）。
+- 【2026-11-30追記】11月27〜28日の公表として、福岡ソフトバンクホークス（タカポイント会員・クラブホークス会員の生年月日などの属性情報と識別ID 約130万件。氏名・連絡先は含まない）、ライフネット生命（生年月日・契約の有無・架電可否 最大約111万件、うちユーザー識別子を伴うもの最大約4万件）、三井住友信託銀行（家計簿アプリ「Smart Life Designer」のアプリIDと閲覧履歴等1,823件）、コドモン（施設職員1,473アカウントの識別用文字列と利用状況）、北國銀行（「トチツーカ」の内部ユーザーID 291件）、日本郵政（第三者が客を特定できる情報は含まれないとして件数は本文で示さず）、三重県（院内保育所の委託事業者が使う「ルクミーフォト」連携分、最大9件）がある。広島県は11月27日の第二報で、委託事業者モアクトの内部管理用番号の漏えいが確認され、氏名・連絡先・ログインIDなどの漏えいはなかったと公表した（[福岡ソフトバンクホークス](https://www.softbankhawks.co.jp/news/detail/20261127_001.html)、[ライフネット生命（PDF）](https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf)、[三井住友信託銀行（PDF）](https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261127.pdf)、[コドモン](https://www.codmon.co.jp/news-2/14985/)、[北國銀行](https://www.ccig.co.jp/news/20261127/)、[日本郵政](https://www.japanpost.jp/news/pressrelease/20261127_01/)、[三重県](https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm)、[広島県 第二報](https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html)）。
+- 【2026-11-30追記】プレイドのニュースページとステータスページには、11月20日の調査結果の公表以降、新しい発表はない（11月30日朝時点）（[プレイド ニュース](https://plaid.co.jp/news/)、[KARTE Status](https://status.karte.io/)）。
 
 ### わかっていないこと
 
@@ -172,6 +177,9 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 | 2026-11-26 | Peach（最大約944万件、2025年8月に契約終了）、アテニア（最大663,481件、2019年5月に利用終了）、ヤッホーブルーイング第二報（2,994件で確定）、OMデジタルソリューションズ（最大約68万人）、ベルフェイス第3報（119,535件）が公表（【2026-11-28追記】） | [Peach（Aviation Wire）](https://www.aviationwire.jp/archives/355193)、[アテニア](https://www.attenir.co.jp/news/pdf/news_20261126.pdf)、[よなよなの里](https://yonasato.com/ec/news/topics/1121)、[OMデジタルソリューションズ](https://www.om-digitalsolutions.com/ja/news/corporate-information/nr20261126.html)、[ベルフェイス](https://bellface.co.jp/news/8238/) |
 | 2026-11-27 | 日本経済新聞社第2報（539万9,986件）、NTTソルマーレ第2報（コミックシーモア最大約32万件に更新）、auフィナンシャルサービス第二報（36,416件）が公表。ITmedia NEWSが契約終了後のデータ漏えいの相次ぐ公表をまとめる（【2026-11-28追記】） | [日本経済新聞社](https://www.nikkei.co.jp/nikkeiinfo/news/information/1590.html)、[NTTソルマーレ](https://www.nttsolmare.com/press/2026/1127.html)、[auフィナンシャルサービス](https://www.kddi-fs.com/contents/important/1038.html)、[ITmedia NEWS](https://www.itmedia.co.jp/news/article/2611/27/2000003517/) |
 | 2026-11-26〜27 | Peachの公式発表（PDF）を確認（最大約944万件、2019〜2023年ごろのデータ）。スタディストが第三報（11月26日、氏名は含まれないと確定）、しまむらが第二報（11月27日、会員番号約5万件の漏えいを追加）を公表（【2026-11-29追記】） | [Peach（PDF）](https://www.flypeach.com/application/files/2417/9567/2811/20261126_INFO_JP.pdf)、[スタディスト](https://studist.jp/news/news_20261126)、[しまむら（PDF）](https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf) |
+| 2026-11-24〜25 | マイナビ、TENTIAL、永谷園、山形銀行、東宝続報（3,470,217件）、ミスターマックス（最大1,806,330件）、パルシステム（1,997,972件）、JCB（最大約15万件）、かんぽ生命（最大約6万件）、ラ・ポンテ（33,222件）、横浜信用金庫、医学書院、東北電力が公表（【2026-11-30追記】取りこぼし分） | [マイナビ](https://www.mynavi.jp/topics/post_55321.html)、[東宝 続報（PDF）](https://www.toho.co.jp/company/2026/1124-pr-1.pdf)、[ミスターマックス・ホールディングス（PDF）](https://www.mrmaxhd.co.jp/release/upload/20261125_release.pdf)、[パルシステム](https://information.pal-system.co.jp/press/20261125-incident/)、[ジェーシービー（PDF）](https://www.jcb.co.jp/release/pdf/oshirase_20261125.pdf) |
+| 2026-11-26 | ニューバランスジャパン（最大約374万件）、集英社、PIVOT、スヴェンソン、三菱地所、SmartHR、ビーグリーが公表。ワールドが対象を最大932万件に更新（【2026-11-30追記】） | [ニューバランスジャパン](https://company.newbalance.jp/press/2026/p-74134)、[集英社（PDF）](https://www.shueisha.co.jp/wp-content/uploads/2026/11/20261126.pdf)、[三菱地所（PDF）](https://www.mec.co.jp/news/notice_detail/mec/261126.pdf)、[ワールド（11月26日更新）](https://corp.world.co.jp/news/company/2026/15602/) |
+| 2026-11-27〜28 | 福岡ソフトバンクホークス（約130万件）、ライフネット生命（最大約111万件）、三井住友信託銀行、コドモン、北國銀行、日本郵政、三重県（最大9件）が公表。広島県が第二報（【2026-11-30追記】） | [福岡ソフトバンクホークス](https://www.softbankhawks.co.jp/news/detail/20261127_001.html)、[ライフネット生命（PDF）](https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf)、[日本郵政](https://www.japanpost.jp/news/pressrelease/20261127_01/)、[三重県](https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm)、[広島県 第二報](https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html) |
 
 ## 発表内容の整理
 
@@ -326,3 +334,32 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 - [Peach Aviation「当社が利用していた外部サービス「KARTE」への不正アクセスについて」（2026-11-26、PDF）](https://www.flypeach.com/application/files/2417/9567/2811/20261126_INFO_JP.pdf)
 - [しまむら「当社が利用する外部サービス「KARTE」への不正アクセスに伴う一部会員情報漏えいに関するお知らせ（第二報）」（2026-11-27、PDF）](https://www.shimamura.gr.jp/assets-c/uploads/release20261127_Informationleak2.pdf)
 - [スタディスト「外部サービス「KARTE」への不正アクセスに関するお詫びとご報告（第三報）」（2026-11-26）](https://studist.jp/news/news_20261126)
+- [マイナビ](https://www.mynavi.jp/topics/post_55321.html)
+- [TENTIAL](https://corp.tential.jp/news/20261124001/)
+- [永谷園](https://www.nagatanien.co.jp/a.php?id=2128)
+- [山形銀行（PDF）](https://www.yamagatabank.co.jp/release/pdf/3456.pdf)
+- [東宝 続報（PDF）](https://www.toho.co.jp/company/2026/1124-pr-1.pdf)
+- [ミスターマックス・ホールディングス（PDF）](https://www.mrmaxhd.co.jp/release/upload/20261125_release.pdf)
+- [ジェーシービー（PDF）](https://www.jcb.co.jp/release/pdf/oshirase_20261125.pdf)
+- [かんぽ生命（PDF）](https://www.jp-life.japanpost.jp/information/assets/pdf/2026/1125pr-03.pdf)
+- [横浜信用金庫（PDF）](https://www.yokoshin.co.jp/_kojin/pdf/20261125_oshirase2.pdf)
+- [医学書院](https://www.igaku-shoin.co.jp/news/y2026/1125)
+- [ラ・ポンテ](https://www.fit-chan.com/support/news/info/2724/)
+- [パルシステム](https://information.pal-system.co.jp/press/20261125-incident/)
+- [東北電力（PDF）](https://www.tohoku-epco.co.jp/news/normal/__icsFiles/afieldfile/2026/11/25/1249387.pdf)
+- [集英社（PDF）](https://www.shueisha.co.jp/wp-content/uploads/2026/11/20261126.pdf)
+- [PIVOT](https://pivot.inc/news/7105/)
+- [SmartHR](https://smarthr.co.jp/news/info/20261126/)
+- [スヴェンソン](https://www.mens-svenson.net/information/20261126-1/)
+- [三菱地所（PDF）](https://www.mec.co.jp/news/notice_detail/mec/261126.pdf)
+- [ニューバランスジャパン](https://company.newbalance.jp/press/2026/p-74134)
+- [ビーグリー](https://www.beaglee.com/news/info/2026/11/9974/)
+- [ワールド（11月26日更新）](https://corp.world.co.jp/news/company/2026/15602/)
+- [福岡ソフトバンクホークス](https://www.softbankhawks.co.jp/news/detail/20261127_001.html)
+- [三井住友信託銀行（PDF）](https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261127.pdf)
+- [北國銀行](https://www.ccig.co.jp/news/20261127/)
+- [ライフネット生命（PDF）](https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf)
+- [コドモン](https://www.codmon.co.jp/news-2/14985/)
+- [日本郵政](https://www.japanpost.jp/news/pressrelease/20261127_01/)
+- [広島県 第二報](https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html)
+- [三重県](https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm)
