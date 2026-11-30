@@ -264,6 +264,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-11-30 [Jagex ― RuneScapeのシステムに不正アクセス、認証アプリの登録を全員分リセット](posts/2026-11-30-jagex-runescape-unauthorized-access-authenticator-reset.md)
+- 2026-11-30 [韓国郵政 ― 配達場所の変更サービスから書留郵便の顧客情報が流出](posts/2026-11-30-korea-post-delivery-location-change-registered-mail-leak.md)
+- 2026-11-30 [Remus Stealer ― 宣伝された「Gmailのゼロデイ」は不正なChrome拡張だった](posts/2026-11-30-remus-stealer-gmail-zero-day-claim-malicious-chrome-extension.md)
 - 2026-11-29 [College Board ― アカウント作成と財政援助申請のシステムに侵入された](posts/2026-11-29-college-board-account-signup-css-profile-intrusion.md)
 - 2026-11-29 [Q-Dir・DesktopOK ― 公式サイトの配布物がRAT入りに差し替えられた](posts/2026-11-29-softwareok-q-dir-desktopok-installer-tampering-python-rat.md)
 - 2026-11-28 [1Password ― 社員のGitHubアカウント経由で顧客情報が盗まれた](posts/2026-11-28-1password-employee-github-account-backend-malicious-code.md)
