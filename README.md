@@ -11,6 +11,10 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-11-30 [カンフェティ ― チケット販売サービスのサーバーに不正アクセス、会員情報が流出](posts/2026-11-30-confetti-ticket-server-member-data-leak.md)
+- 2026-11-30 [ファンケル ― 肌測定サービスの委託先データベースに不正アクセス](posts/2026-11-30-fancl-skin-check-scope-contractor-database.md)
+- 2026-11-30 [JERA ― 利用するシステムに不正アクセス、保有情報が外部に流出](posts/2026-11-30-jera-system-unauthorized-access-428-records.md)
+- 2026-11-30 [NHK文化センター ― サイトに不正アクセス、受講者の個人情報が漏えい](posts/2026-11-30-nhk-culture-center-website-member-data-download.md)
 - 2026-11-29 [ビックカメラ ― 一部システムへの侵入で顧客情報漏えいのおそれ](posts/2026-11-29-biccamera-group-system-intrusion-customer-data.md)
 - 2026-11-29 [フェリシモ ― メール配信と過去のサービスのシステムに不正アクセス](posts/2026-11-29-felissimo-mail-delivery-legacy-service-system-breach.md)
 - 2026-11-29 [GMOペパボ ― ロリポップ！の顧客情報がデータ分析基盤から持ち出された](posts/2026-11-29-gmo-pepabo-lolipop-data-analytics-platform-exfiltration.md)
