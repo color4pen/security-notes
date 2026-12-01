@@ -1,7 +1,7 @@
 ---
 title: "アララ メッセージ ― 不正アクセスで配信リストのメールアドレスが流出"
 date: 2026-10-29
-updated: 2026-11-30
+updated: 2026-12-01
 region: domestic
 status: ongoing
 issue: 96
@@ -112,6 +112,8 @@ description: "メール配信「アララ メッセージ」への不正アク�
 - 【2026-11-30追記】取りこぼし分：repica経由（10月8日〜29日配信分など）の公表として、千葉興業銀行171,260件（11月6日）（[千葉興業銀行](https://www.chibakogyo-bank.co.jp/news/important/of_ja_important_2.html)）、リナビス158,960件（11月11日）（[リナビス](https://www.rinavis.com/f/notice_20261111)）、メーカーズシャツ鎌倉 約16万件（[メーカーズシャツ鎌倉](https://yomukama.shirt.co.jp/5374)）、ルノー・ジャポン96,027件（ルノー・アルピーヌのニュースレター）（[ルノー・ジャポン](https://www.alpinecars.jp/news/ajinfo2611/)）、ユーグレナ（akyrise）177,063件（11月5日）（[ユーグレナ](https://www.euglena.jp/news/20261105-1/)）がある。いずれもメールアドレスの流出としている。
 - 【2026-11-30追記】取りこぼし分：そのほかの利用企業の公表として、サイバード98,738件（11月6日）（[サイバード](https://www.cybird.co.jp/news/2026110602/)）、ギフトパッド144,364件（11月11日）（[ギフトパッド](https://corp.giftpad.co.jp/article_source/data/news/detail/2026/253.html)）、TOKYO GLOBAL GATEWAY 14,143件（11月11日）（[TGG](https://tokyo-global-gateway.com/information/email_delivery_system_20261111/)）、東京ガス「ガス本管埋設状況確認サービス」85,565件（11月12日）（[東京ガス](https://www.tokyo-gas.co.jp/news/press/20261112-02.html)）、JR九州商事（「駅長おすすめのJQMALL」など）約50,000件（11月13日）（[JR九州商事（PDF）](https://www.jrk-shoji.co.jp/cms/wp-content/uploads/2026/11/%E6%8F%90%E6%90%BA%E5%85%88%EF%BC%88%E3%82%A2%E3%83%A9%E3%83%A9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%EF%BC%89%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E9%9B%BB%E5%AD%90%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AE%E6%BC%8F%E6%B4%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf)）、ロココ105,731件（11月13日）（[ロココ](https://www.rococo.co.jp/news/20261113)）、リーバー計21,457件（うち2,181件はサービスのログインID・パスワードも含む）（11月10日、11月13日更新）（[リーバー](https://www.leber.jp/news/l_t8j3baxrf5/)）、日本デジタル研究所（JDL）第二報で28,921件から28,475件に訂正（[JDL 第二報](https://www.jdl.co.jp/info/security-info202611-2.html)）、京都府（京都文化博物館のアソビュー経由のチケット購入者 約550枚分）（11月16日）（[京都府（PDF）](https://www.pref.kyoto.jp/press/documents/2026111605.pdf)）がある。
 - 【2026-11-30追記】自治体・団体の公表（取りこぼし分を含む）：三木市は11月24日、マイナンバーカード交付予約・管理システム（TKC）の返信メール希望者243件の漏えいを公表し、返信サービスはTKCが新たに構築したメール送信基盤で再開したとした（[三木市](https://www.city.miki.lg.jp/soshiki/21/99879.html)）。渋谷区は11月25日、渋谷サービス公社が使うトライベック「Hirameki 7」と連携するアララのメール配信経由で、渋谷ハチコウ大学クラブ活動2,877件・健康はつらつ事業868件のメールアドレスの漏えいを公表した（[渋谷区](https://www.city.shibuya.tokyo.jp/kusei/koho/shibuya-portal/unauthorized_access_20261125.html)）。小田原市は11月26日の更新で1,741件（全登録 約4万9千件中）と公表した（[小田原市](https://www.city.odawara.kanagawa.jp/field/tax-resi/resident/mynumber/p43342.html)）。大阪大学は11月27日、安否確認システム「ANPIC」のメール配信委託先アララ経由で、学生32,112件・教職員19,779件の計51,891件の登録メールアドレスの漏えいを公表した（[大阪大学](https://www.osaka-u.ac.jp/ja/news/topics/2026/11/27001)）。日本秘湯を守る会は11月27日、7月24日・8月28日のキャンペーンメール配信先182,361件のメールアドレスの漏えいを公表した（[日本秘湯を守る会](https://www.hitou.or.jp/static/security_incident_20261127)）。
+- 【2026-12-01追記】神戸市は11月30日、マイナンバーカード交付の窓口予約・管理システムが使うアララメッセージへの不正アクセスで、利用者のメールアドレス8,566件（7月1日〜10月31日の配信分）が漏えいしたと発表した。メールアドレス以外の個人情報は含まれないとの報告を受けている。システム運用事業者から11月27日に確定報告を受けた。予約前日のリマインドメールは配信できない状態が続いている（[神戸市](https://www.city.kobe.lg.jp/a53715/140995057409.html)）。
+- 【2026-12-01追記】取りこぼし分：三重大学は11月26日、安否確認システム「ANPIC」に登録されたメールアドレス14,074件（1人最大3件のため、人数では学生7,465名・教職員2,291名）が漏えいしたと発表した。氏名・所属・パスワードなどの漏えいは確認されていない（[三重大学](https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html)）。
 
 ### わかっていないこと
 
@@ -214,6 +216,7 @@ description: "メール配信「アララ メッセージ」への不正アク�
 | 11-26〜27 | 郡山市がマイナンバーカード交付予約システム分を1,385件と確定（11月26日、公式発表を確認）。名鉄協商がMKPカードのメール受信者100,442件の流出を公表（11月27日）（【2026-11-29追記】）（[郡山市](https://www.city.koriyama.lg.jp/site/mynumber/196483.html)、[名鉄協商](https://www.mkyosho.co.jp/news/2026/11/27/13-913/?list=1)） |
 | 11-24〜27 | 三木市（243件、11月24日）、渋谷区（3,745件、11月25日）、小田原市（1,741件、11月26日）、大阪大学（51,891件、11月27日）、日本秘湯を守る会（182,361件、11月27日）、不二家第二報（76,508件で確定、11月27日）が公表（【2026-11-30追記】）（[三木市](https://www.city.miki.lg.jp/soshiki/21/99879.html)、[渋谷区](https://www.city.shibuya.tokyo.jp/kusei/koho/shibuya-portal/unauthorized_access_20261125.html)、[小田原市](https://www.city.odawara.kanagawa.jp/field/tax-resi/resident/mynumber/p43342.html)、[大阪大学](https://www.osaka-u.ac.jp/ja/news/topics/2026/11/27001)、[日本秘湯を守る会](https://www.hitou.or.jp/static/security_incident_20261127)、[不二家（PDF）](https://www.fujiya-peko.co.jp/assets/pdf/release20261127_1.pdf)） |
 | 11-25 | アララが新サービス計画を公表。旧サービスは作り直し、12月8日にSMTP送信・簡易配信ツールの提供開始予定、2月に新管理画面とAPI。攻撃を受けたサーバーは破棄、アカウントは全面刷新（【2026-11-30追記】）（[アララ 新サービス計画](https://am.arara.com/info/roadmap/)） |
+| 11-26〜30 | 三重大学（ANPIC 14,074件、11月26日）（【2026-12-01追記】取りこぼし分）、神戸市（窓口予約・管理システム 8,566件、11月30日）が公表（【2026-12-01追記】）（[三重大学](https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html)、[神戸市](https://www.city.kobe.lg.jp/a53715/140995057409.html)） |
 
 ## 発表内容の整理
 
@@ -305,6 +308,8 @@ description: "メール配信「アララ メッセージ」への不正アク�
 | GMOメイクショップ（【2026-11-30追記】11月5日、11月12日更新） | メール配信プラス・MakeRepeaterの配信先とショップ運営者のアドレス約1,260万件、makeshop CRM 約4万件。メールアドレスのみ（[GMOメイクショップ](https://www.makeshop.co.jp/news/info/2026-11-05_2/)） |
 | 大阪大学「ANPIC」（【2026-11-30追記】11月27日） | 学生32,112件・教職員19,779件の計51,891件の登録メールアドレス（[大阪大学](https://www.osaka-u.ac.jp/ja/news/topics/2026/11/27001)） |
 | 日本秘湯を守る会（【2026-11-30追記】11月27日） | 7月24日・8月28日のキャンペーンメール配信先182,361件のメールアドレス。予約サービスの登録情報は含まれない（[日本秘湯を守る会](https://www.hitou.or.jp/static/security_incident_20261127)） |
+| 三重大学「ANPIC」（【2026-12-01追記】11月26日） | 登録メールアドレス14,074件（学生7,465名・教職員2,291名）。氏名・所属・パスワードは含まれない（[三重大学](https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html)） |
+| 神戸市 窓口予約・管理システム（【2026-12-01追記】11月30日） | マイナンバーカード交付の予約利用者のメールアドレス8,566件（7月1日〜10月31日配信分）。その他の個人情報は含まれない（[神戸市](https://www.city.kobe.lg.jp/a53715/140995057409.html)） |
 
 **考察**
 
@@ -477,3 +482,5 @@ PHP2Shellは修正版の公開前から悪用の試みが観測されていた�
 - [小田原市（2026-11-26更新）](https://www.city.odawara.kanagawa.jp/field/tax-resi/resident/mynumber/p43342.html)
 - [大阪大学（2026-11-27）](https://www.osaka-u.ac.jp/ja/news/topics/2026/11/27001)
 - [日本秘湯を守る会（2026-11-27）](https://www.hitou.or.jp/static/security_incident_20261127)
+- [三重大学「安否確認システム（ANPIC）におけるメールアドレスの情報漏えいについて」（2026-11-26）](https://www.mie-u.ac.jp/news/topics/2026/11/anpic.html)
+- [神戸市「窓口予約・管理システムが利用するメール送信サービスにおける情報漏えい」（2026-11-30）](https://www.city.kobe.lg.jp/a53715/140995057409.html)

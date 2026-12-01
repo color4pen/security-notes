@@ -1,7 +1,7 @@
 ---
 title: "プレイド「KARTE」 ― 不正アクセスを検知し全機能を停止"
 date: 2026-11-13
-updated: 2026-11-30
+updated: 2026-12-01
 region: domestic
 status: ongoing
 issue: 169
@@ -103,6 +103,10 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 - 【2026-11-30追記】11月26日の公表として、ニューバランスジャパン（公式オンラインストア会員の顧客番号・性別・生年月日・最終購入商品名 最大約374万件、ハッシュ化したメールアドレス約12万件）、集英社（ジャンプキャラクターズストア会員の生年月日707,852件・性別707,681件と、3サービスの管理用符号 最大計64,686件）、PIVOT（固有識別子・年齢・性別 最大195,365件）、スヴェンソン（メールアドレス・電話番号・住所・生年月日など140,949件）、三菱地所（update!MARUNOUCHI for workers 22,798件、NEW PORTデリバリープラットフォームの氏名・メールアドレス15,548件、みなとみらいポイントアプリの内部ID 60,000件など8サービス）、SmartHR（2026年2月まで利用。メールアドレス561件とハッシュ化したメールアドレス60,000件）、ビーグリー（「まんが王国」の識別子 最大29,864件、うち漏洩確認20件）がある。ワールドは同日の更新で、「ワールド オンラインストア」の対象を最大932万件（会員ID・会員証番号・メールアドレスの一部・ニックネームなど。メールアドレスは約131万件）に広げた（[ニューバランスジャパン](https://company.newbalance.jp/press/2026/p-74134)、[集英社（PDF）](https://www.shueisha.co.jp/wp-content/uploads/2026/11/20261126.pdf)、[PIVOT](https://pivot.inc/news/7105/)、[スヴェンソン](https://www.mens-svenson.net/information/20261126-1/)、[三菱地所（PDF）](https://www.mec.co.jp/news/notice_detail/mec/261126.pdf)、[SmartHR](https://smarthr.co.jp/news/info/20261126/)、[ビーグリー](https://www.beaglee.com/news/info/2026/11/9974/)、[ワールド（11月26日更新）](https://corp.world.co.jp/news/company/2026/15602/)）。
 - 【2026-11-30追記】11月27〜28日の公表として、福岡ソフトバンクホークス（タカポイント会員・クラブホークス会員の生年月日などの属性情報と識別ID 約130万件。氏名・連絡先は含まない）、ライフネット生命（生年月日・契約の有無・架電可否 最大約111万件、うちユーザー識別子を伴うもの最大約4万件）、三井住友信託銀行（家計簿アプリ「Smart Life Designer」のアプリIDと閲覧履歴等1,823件）、コドモン（施設職員1,473アカウントの識別用文字列と利用状況）、北國銀行（「トチツーカ」の内部ユーザーID 291件）、日本郵政（第三者が客を特定できる情報は含まれないとして件数は本文で示さず）、三重県（院内保育所の委託事業者が使う「ルクミーフォト」連携分、最大9件）がある。広島県は11月27日の第二報で、委託事業者モアクトの内部管理用番号の漏えいが確認され、氏名・連絡先・ログインIDなどの漏えいはなかったと公表した（[福岡ソフトバンクホークス](https://www.softbankhawks.co.jp/news/detail/20261127_001.html)、[ライフネット生命（PDF）](https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf)、[三井住友信託銀行（PDF）](https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261127.pdf)、[コドモン](https://www.codmon.co.jp/news-2/14985/)、[北國銀行](https://www.ccig.co.jp/news/20261127/)、[日本郵政](https://www.japanpost.jp/news/pressrelease/20261127_01/)、[三重県](https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm)、[広島県 第二報](https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html)）。
 - 【2026-11-30追記】プレイドのニュースページとステータスページには、11月20日の調査結果の公表以降、新しい発表はない（11月30日朝時点）（[プレイド ニュース](https://plaid.co.jp/news/)、[KARTE Status](https://status.karte.io/)）。
+- 【2026-12-01追記】11月30日、利用企業の続報が相次いだ。三菱UFJ銀行は続報で、11月24日にプレイドから追加の報告を受け、顧客管理番号（変換したもの）約5万件の漏えいが新たにわかったと発表した。影響範囲の精査は11月30日に終えた（[三菱UFJ銀行](https://www.bk.mufg.jp/news/news2026/pdf/news1130.pdf)）。Francfranc（アインHD）は第二報で件数を確定し、会員情報は最大5,982,813件（ハッシュ化した氏名・ユーザーID・都道府県。生年月日は含まず、市区町村は空欄）、購入履歴関連は最大4,003,715件（性別・生年月日・郵便番号・年代。ECと店舗）、イベントデータに含まれるユーザーIDは最大6,003件とした（[Francfranc 第二報](https://www.francfranc.co.jp/news/2026/v3q3ud2vb)）。
+- 【2026-12-01追記】コメ兵（コメ兵HD）は11月30日21時の更新で、プレイドの調査で漏えいを確認したとし、393,087件（氏名・性別・住所・メールアドレス・顧客管理番号・LINE内部識別子のいずれかまたはすべて）と公表した。カード情報は含まれない（[コメ兵ホールディングス](https://komehyohds.com/2026/11/30/%e5%bd%93%e7%a4%be%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97%e3%81%ae%e5%ad%90%e4%bc%9a%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e5%a4%96%e9%83%a8%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%a7%94/)）。ワコールは11月30日に更新し、社内管理番号約12万件を加えた。年齢・生年月日・性別は単独の情報で、項目に変更はないとしている（[ワコール](https://www.wacoal.jp/notice/202611/20261118.html)）。マネーフォワードは11月30日の追記で、識別子の件数を62,394件（従来59,998件）、マネーフォワードエックス分を22,484件（同22,443件）に改め、従業員の情報（メールアドレス・氏名・電話番号）も対象に加えた（[マネーフォワード](https://corp.moneyforward.com/news/info/20261120-mf-press-1/)）。ドコモ・ファイナンスは、専用ID・パスワードによるログインを11月30日11時30分に再開した。会員番号と暗証番号によるログインは止めたまま（[ドコモ・ファイナンス](https://finance.docomo.ne.jp/member/news/release261130.pdf)）。
+- 【2026-12-01追記】取りこぼし分：モリサワは11月26日の第三報で、漏えいした項目をユーザーIDとメールアドレスに絞り込んだ（件数23,957件は変わらず）。11月26日16時に対象者への通知を終え、個人情報保護委員会に報告した（[モリサワ 第三報](https://www.morisawa.co.jp/about/news/19318)）。
+- 【2026-12-01追記】プレイドのニュースページには、11月20日の調査結果の公表以降も新しい発表はない（12月1日時点）（[プレイド ニュース](https://plaid.co.jp/news/)）。
 
 ### わかっていないこと
 
@@ -180,6 +184,8 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 | 2026-11-24〜25 | マイナビ、TENTIAL、永谷園、山形銀行、東宝続報（3,470,217件）、ミスターマックス（最大1,806,330件）、パルシステム（1,997,972件）、JCB（最大約15万件）、かんぽ生命（最大約6万件）、ラ・ポンテ（33,222件）、横浜信用金庫、医学書院、東北電力が公表（【2026-11-30追記】取りこぼし分） | [マイナビ](https://www.mynavi.jp/topics/post_55321.html)、[東宝 続報（PDF）](https://www.toho.co.jp/company/2026/1124-pr-1.pdf)、[ミスターマックス・ホールディングス（PDF）](https://www.mrmaxhd.co.jp/release/upload/20261125_release.pdf)、[パルシステム](https://information.pal-system.co.jp/press/20261125-incident/)、[ジェーシービー（PDF）](https://www.jcb.co.jp/release/pdf/oshirase_20261125.pdf) |
 | 2026-11-26 | ニューバランスジャパン（最大約374万件）、集英社、PIVOT、スヴェンソン、三菱地所、SmartHR、ビーグリーが公表。ワールドが対象を最大932万件に更新（【2026-11-30追記】） | [ニューバランスジャパン](https://company.newbalance.jp/press/2026/p-74134)、[集英社（PDF）](https://www.shueisha.co.jp/wp-content/uploads/2026/11/20261126.pdf)、[三菱地所（PDF）](https://www.mec.co.jp/news/notice_detail/mec/261126.pdf)、[ワールド（11月26日更新）](https://corp.world.co.jp/news/company/2026/15602/) |
 | 2026-11-27〜28 | 福岡ソフトバンクホークス（約130万件）、ライフネット生命（最大約111万件）、三井住友信託銀行、コドモン、北國銀行、日本郵政、三重県（最大9件）が公表。広島県が第二報（【2026-11-30追記】） | [福岡ソフトバンクホークス](https://www.softbankhawks.co.jp/news/detail/20261127_001.html)、[ライフネット生命（PDF）](https://www.lifenet-seimei.co.jp/shared/pdf/202611-27-news.pdf)、[日本郵政](https://www.japanpost.jp/news/pressrelease/20261127_01/)、[三重県](https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm)、[広島県 第二報](https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html) |
+| 2026-11-26 | モリサワ第三報（項目をユーザーIDとメールアドレスに絞り込み、通知完了・個人情報保護委員会へ報告）（【2026-12-01追記】取りこぼし分） | [モリサワ](https://www.morisawa.co.jp/about/news/19318) |
+| 2026-11-30 | 三菱UFJ銀行続報（顧客管理番号約5万件を追加）、Francfranc第二報（会員情報最大5,982,813件・購入履歴関連最大4,003,715件で確定）、コメ兵（393,087件）、ワコール（社内管理番号約12万件を追加）、マネーフォワード（62,394件に更新、従業員情報も対象）、ドコモ・ファイナンス（専用ID・パスワードのログインを再開）（【2026-12-01追記】） | [三菱UFJ銀行](https://www.bk.mufg.jp/news/news2026/pdf/news1130.pdf)、[Francfranc](https://www.francfranc.co.jp/news/2026/v3q3ud2vb)、[コメ兵HD](https://komehyohds.com/2026/11/30/%e5%bd%93%e7%a4%be%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97%e3%81%ae%e5%ad%90%e4%bc%9a%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e5%a4%96%e9%83%a8%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%a7%94/)、[ワコール](https://www.wacoal.jp/notice/202611/20261118.html)、[マネーフォワード](https://corp.moneyforward.com/news/info/20261120-mf-press-1/)、[ドコモ・ファイナンス](https://finance.docomo.ne.jp/member/news/release261130.pdf) |
 
 ## 発表内容の整理
 
@@ -363,3 +369,8 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 - [日本郵政](https://www.japanpost.jp/news/pressrelease/20261127_01/)
 - [広島県 第二報](https://www.pref.hiroshima.lg.jp/soshiki/45/hiroshima-ecoaction-notice.html)
 - [三重県](https://www.pref.mie.lg.jp/TOPICS/m03628000010031.htm)
+- [三菱UFJ銀行 委託先サービスへの不正アクセスに関する続報（2026-11-30、PDF）](https://www.bk.mufg.jp/news/news2026/pdf/news1130.pdf)
+- [Francfranc お客さま情報流出に関する第二報（2026-11-30）](https://www.francfranc.co.jp/news/2026/v3q3ud2vb)
+- [コメ兵ホールディングス「当社の子会社が利用する外部システム（委託先「KARTE」）からの個人情報漏えいに関するお知らせ」（2026-11-30 21:00更新）](https://komehyohds.com/2026/11/30/%e5%bd%93%e7%a4%be%e3%82%b0%e3%83%ab%e3%83%bc%e3%83%97%e3%81%ae%e5%ad%90%e4%bc%9a%e7%a4%be%e3%81%8c%e5%88%a9%e7%94%a8%e3%81%99%e3%82%8b%e5%a4%96%e9%83%a8%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e5%a7%94/)
+- [ドコモ・ファイナンス お知らせ（2026-11-30、PDF）](https://finance.docomo.ne.jp/member/news/release261130.pdf)
+- [モリサワ「当社委託先サービスへの不正アクセスによる個人情報漏洩に関するお詫びとお知らせ（第三報）」（2026-11-26）](https://www.morisawa.co.jp/about/news/19318)
