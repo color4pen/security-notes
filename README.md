@@ -430,6 +430,8 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-01 [Cacti ― ゲストアクセス経由でコマンドを実行される欠陥が悪用](posts/2026-12-01-cacti-4http2shell-guest-sqli-rce-exploited.md)
+- 2026-12-01 [Movable Type ― 認証なしでOSコマンドを実行される欠陥が悪用](posts/2026-12-01-movable-type-cve-2026-125615-mt-wizard-command-injection-exploited.md)
 - 2026-11-29 [GeoServer ― 管理者乗っ取りにつながる欠陥2件が悪用](posts/2026-11-29-geoserver-cve-2026-120705-129243-wfs-stored-query-exploited.md)
 - 2026-11-29 [WP Rocket ― 認証なしでPHPを書き込まれる欠陥が悪用](posts/2026-11-29-wp-rocket-cve-2026-125812-unauthenticated-rce-exploited.md)
 - 2026-11-27 [Drupal ― インストーラーを使ったサイト乗っ取りが悪用された](posts/2026-11-27-drupal-installer-fail2install-cve-2026-132165-exploited.md)
