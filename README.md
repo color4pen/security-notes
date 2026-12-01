@@ -269,6 +269,8 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-01 [easyDNS ― 社内の監視システムから侵入され、顧客情報とAWSキーが流出](posts/2026-12-01-easydns-monitoring-system-aws-keys-customer-data-breach.md)
+- 2026-12-01 [React2Keys ― React2Shellを突いてサーバーの秘密情報を集める攻撃作戦](posts/2026-12-01-react2keys-react2shell-automated-credential-theft-campaign.md)
 - 2026-11-30 [Jagex ― RuneScapeのシステムに不正アクセス、認証アプリの登録を全員分リセット](posts/2026-11-30-jagex-runescape-unauthorized-access-authenticator-reset.md)
 - 2026-11-30 [韓国郵政 ― 配達場所の変更サービスから書留郵便の顧客情報が流出](posts/2026-11-30-korea-post-delivery-location-change-registered-mail-leak.md)
 - 2026-11-30 [Remus Stealer ― 宣伝された「Gmailのゼロデイ」は不正なChrome拡張だった](posts/2026-11-30-remus-stealer-gmail-zero-day-claim-malicious-chrome-extension.md)
