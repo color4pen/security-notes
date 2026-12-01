@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-01 [ENEOSホールディングス ― ファイルサーバーなどへの不正アクセスで情報漏えい](posts/2026-12-01-eneos-holdings-file-server-data-leak.md)
+- 2026-12-01 [ハンゲ ― 不正アクセスの影響で5タイトルが再開せず終了](posts/2026-12-01-hange-unauthorized-access-five-titles-terminated.md)
+- 2026-12-01 [IIJ ― ISP向けメールサービスのサーバーに不正アクセス](posts/2026-12-01-iij-isp-mailsaas-server-unauthorized-access.md)
+- 2026-12-01 [RUNNET ― コミュニティ機能に不正アクセス、会員情報が漏えい](posts/2026-12-01-runnet-community-feature-unauthorized-access.md)
+- 2026-12-01 [食べチョク ― 脆弱性を突かれ顧客と生産者の情報が漏えい](posts/2026-12-01-tabechoku-server-vuln-database-exfiltration.md)
 - 2026-11-30 [カンフェティ ― チケット販売サービスのサーバーに不正アクセス、会員情報が流出](posts/2026-11-30-confetti-ticket-server-member-data-leak.md)
 - 2026-11-30 [ファンケル ― 肌測定サービスの委託先データベースに不正アクセス](posts/2026-11-30-fancl-skin-check-scope-contractor-database.md)
 - 2026-11-30 [JERA ― 利用するシステムに不正アクセス、保有情報が外部に流出](posts/2026-11-30-jera-system-unauthorized-access-428-records.md)
