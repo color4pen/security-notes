@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-02 [109シネマズ ― 不正アクセスの可能性でオンライン販売を停止](posts/2026-12-02-109cinemas-tokyu-recreation-system-unauthorized-access.md)
+- 2026-12-02 [漢検協会 ― 不正アクセスで合否照会やマイページなどを停止](posts/2026-12-02-kanken-web-services-unauthorized-access-suspended.md)
+- 2026-12-02 [MBS ― 映像素材の搬入システムに不正アクセス、関係者情報流出の可能性](posts/2026-12-02-mbs-mbsflight-material-delivery-system-unauthorized-access.md)
+- 2026-12-02 [メディカルノート ― 不正アクセスで予約・医療相談・会員情報が漏えい](posts/2026-12-02-medical-note-hospital-manager-medical-consultation-leak.md)
+- 2026-12-02 [NIMS ― 研究情報の公開や参加受付のWebサーバーに不正アクセス](posts/2026-12-02-nims-web-servers-unauthorized-access.md)
 - 2026-12-01 [ENEOSホールディングス ― ファイルサーバーなどへの不正アクセスで情報漏えい](posts/2026-12-01-eneos-holdings-file-server-data-leak.md)
 - 2026-12-01 [ハンゲ ― 不正アクセスの影響で5タイトルが再開せず終了](posts/2026-12-01-hange-unauthorized-access-five-titles-terminated.md)
 - 2026-12-01 [IIJ ― ISP向けメールサービスのサーバーに不正アクセス](posts/2026-12-01-iij-isp-mailsaas-server-unauthorized-access.md)
