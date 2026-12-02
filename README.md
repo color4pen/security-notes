@@ -274,6 +274,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-02 [カナダ外務省 ― 輸出許可システムNEXCOLに不正アクセス](posts/2026-12-02-canada-nexcol-export-permit-system-breach.md)
+- 2026-12-02 [Docker Sandboxes ― 外部キットの更新でAPIキーを抜き取られる欠陥](posts/2026-12-02-docker-sandboxes-cve-2026-136998-kit-credential-leak.md)
+- 2026-12-02 [Hugging Face・GitHub ― 偽のゲームチートのページで情報窃取マルウェアを配布](posts/2026-12-02-hugging-face-spaces-github-fake-game-cheats-infostealer.md)
 - 2026-12-01 [easyDNS ― 社内の監視システムから侵入され、顧客情報とAWSキーが流出](posts/2026-12-01-easydns-monitoring-system-aws-keys-customer-data-breach.md)
 - 2026-12-01 [React2Keys ― React2Shellを突いてサーバーの秘密情報を集める攻撃作戦](posts/2026-12-01-react2keys-react2shell-automated-credential-theft-campaign.md)
 - 2026-11-30 [Jagex ― RuneScapeのシステムに不正アクセス、認証アプリの登録を全員分リセット](posts/2026-11-30-jagex-runescape-unauthorized-access-authenticator-reset.md)
