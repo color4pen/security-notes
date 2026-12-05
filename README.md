@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-05 [ベアーズ ― 基幹システムに不正アクセス、顧客と従業員の情報が漏えい](posts/2026-12-05-bears-core-system-unauthorized-access-data-leak.md)
+- 2026-12-05 [中部電力ミライズ ― 「カテエネ」関連システムに不正アクセス、Web受付を停止](posts/2026-12-05-chubu-miraiz-katene-unauthorized-access-services-suspended.md)
+- 2026-12-05 [ダイソー ― 店舗取り寄せのシステムに不正アクセス、顧客情報が漏えい](posts/2026-12-05-daiso-store-order-system-admin-privilege-data-leak.md)
+- 2026-12-05 [大阪ガス ― 不正アクセスで「マイ大阪ガス」などのサービスを停止](posts/2026-12-05-osaka-gas-system-unauthorized-access-services-suspended.md)
+- 2026-12-05 [バリューHR ― 健診予約システムの脆弱性を突かれ、予約者情報が漏えい](posts/2026-12-05-valuehr-checkup-reservation-admin-vuln-data-leak.md)
 - 2026-12-03 [安楽亭 ― サーバーへの不正アクセスで顧客・従業員情報が漏えい](posts/2026-12-03-anrakutei-server-unauthorized-access-data-leak.md)
 - 2026-12-03 [CBTソリューションズ ― 試験申込システムでログインIDとパスワードが改ざん](posts/2026-12-03-cbts-exam-system-login-id-password-tampering.md)
 - 2026-12-03 [富国生命 ― 契約者向けマイページに不正アクセス、顧客情報が漏えい](posts/2026-12-03-fukoku-life-mypage-unauthorized-access.md)
