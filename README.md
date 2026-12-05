@@ -451,6 +451,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-05 [Acronis Backup ― cPanel・Plesk用プラグインの欠陥が悪用](posts/2026-12-05-acronis-backup-cpanel-plesk-cve-2026-87887-exploited.md)
+- 2026-12-05 [PingIDM ― ログイン済み利用者が権限を越えられる欠陥が悪用](posts/2026-12-05-pingidm-cve-2026-80325-80326-exploited-kev.md)
+- 2026-12-05 [Veeam Service Provider Console ― 8月修正の欠陥が悪用](posts/2026-12-05-veeam-vspc-cve-2026-58072-58073-exploited.md)
 - 2026-12-01 [Cacti ― ゲストアクセス経由でコマンドを実行される欠陥が悪用](posts/2026-12-01-cacti-4http2shell-guest-sqli-rce-exploited.md)
 - 2026-12-01 [Movable Type ― 認証なしでOSコマンドを実行される欠陥が悪用](posts/2026-12-01-movable-type-cve-2026-125615-mt-wizard-command-injection-exploited.md)
 - 2026-11-29 [GeoServer ― 管理者乗っ取りにつながる欠陥2件が悪用](posts/2026-11-29-geoserver-cve-2026-120705-129243-wfs-stored-query-exploited.md)
