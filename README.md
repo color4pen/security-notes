@@ -284,6 +284,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-05 [DoorDash ― AIツールを使った不正アクセスで利用者情報が漏えい](posts/2026-12-05-doordash-ai-tools-user-data-breach.md)
+- 2026-12-05 [G.SKILL ― 公式サイトのダウンロードリンクが改ざんされマルウェア配布](posts/2026-12-05-gskill-website-download-links-hijacked-backdoor.md)
+- 2026-12-05 [豪Woolworths ― 顧客データベースに不正アクセス、会員情報が漏えい](posts/2026-12-05-woolworths-everyday-rewards-customer-database-breach.md)
 - 2026-12-02 [カナダ外務省 ― 輸出許可システムNEXCOLに不正アクセス](posts/2026-12-02-canada-nexcol-export-permit-system-breach.md)
 - 2026-12-02 [Docker Sandboxes ― 外部キットの更新でAPIキーを抜き取られる欠陥](posts/2026-12-02-docker-sandboxes-cve-2026-136998-kit-credential-leak.md)
 - 2026-12-02 [Hugging Face・GitHub ― 偽のゲームチートのページで情報窃取マルウェアを配布](posts/2026-12-02-hugging-face-spaces-github-fake-game-cheats-infostealer.md)
