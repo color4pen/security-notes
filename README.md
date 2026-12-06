@@ -289,6 +289,8 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-06 [Mixpanel ― Webアプリの外部OSSの脆弱性を突かれ不正アクセス](posts/2026-12-06-mixpanel-web-app-oss-vuln-credentials-revoked.md)
+- 2026-12-06 [UltraMob ― イタリア製スパイウェアがApp Storeで約半年配布](posts/2026-12-06-ultramob-italian-spyware-app-store-ios-shortcut.md)
 - 2026-12-05 [DoorDash ― AIツールを使った不正アクセスで利用者情報が漏えい](posts/2026-12-05-doordash-ai-tools-user-data-breach.md)
 - 2026-12-05 [G.SKILL ― 公式サイトのダウンロードリンクが改ざんされマルウェア配布](posts/2026-12-05-gskill-website-download-links-hijacked-backdoor.md)
 - 2026-12-05 [豪Woolworths ― 顧客データベースに不正アクセス、会員情報が漏えい](posts/2026-12-05-woolworths-everyday-rewards-customer-database-breach.md)
