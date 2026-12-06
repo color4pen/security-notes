@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-06 [ボートレース多摩川「是政式ポイント生活」 ― メールアドレスとパスワードが流出](posts/2026-12-06-boatrace-tamagawa-koremasa-point-site-credentials-leak.md)
+- 2026-12-06 [クルーズ ― クラウド環境に不正アクセス、宿泊者の旅券番号などが流出](posts/2026-12-06-crooz-cloud-server-unauthorized-access-passport-data-leak.md)
+- 2026-12-06 [北陸電力「ほくリンク」 ― 不正アクセスの疑いでポイントが減りシステム停止](posts/2026-12-06-hokuriku-electric-hokulink-points-unauthorized-access.md)
+- 2026-12-06 [日本テニス協会 ― 登録システムで不正操作、登録者の個人情報が漏えい](posts/2026-12-06-jta-membership-unauthorized-operation-data-leak.md)
+- 2026-12-06 [manaable ― 研修プラットフォームの脆弱性を突かれ受講者情報が漏えいの可能性](posts/2026-12-06-manaable-training-platform-vuln-member-data-leak.md)
 - 2026-12-05 [ベアーズ ― 基幹システムに不正アクセス、顧客と従業員の情報が漏えい](posts/2026-12-05-bears-core-system-unauthorized-access-data-leak.md)
 - 2026-12-05 [中部電力ミライズ ― 「カテエネ」関連システムに不正アクセス、Web受付を停止](posts/2026-12-05-chubu-miraiz-katene-unauthorized-access-services-suspended.md)
 - 2026-12-05 [ダイソー ― 店舗取り寄せのシステムに不正アクセス、顧客情報が漏えい](posts/2026-12-05-daiso-store-order-system-admin-privilege-data-leak.md)
