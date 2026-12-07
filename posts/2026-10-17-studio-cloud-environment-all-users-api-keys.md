@@ -1,7 +1,7 @@
 ---
 title: "Studio ― クラウド環境に不正アクセス、APIキー流出の可能性"
 date: 2026-10-17
-updated: 2026-10-28
+updated: 2026-12-07
 region: domestic
 status: ongoing
 issue: 47
@@ -62,6 +62,7 @@ description: "ノーコードWeb制作ツール「Studio」を運営するStudio
 
 - 【2026-10-20】個人情報保護委員会への報告は、利用者が個別報告と、Studioが取りまとめる連名報告のどちらかを選べることになった。連名報告なら速報の期限超過を遅延として扱わない。申し込み方法と受付期間は未定（[Studio](https://studio.design/ja/whats-new/unauthorized-access-2026-10-form)）。
 - 【2026-10-28】連名報告の申し込み受付は11月上旬に始める予定で、日程は改めて案内する。受付期間を設け、期間内に申し込みがなければ連名報告の対象外になる（その場合は個別に報告）。すでに問い合わせ窓口などで希望を伝えた利用者も、受付開始後にフォームから申し込む必要がある。案内はログイン時のお知らせと、10月28日から順次送るメールでも行う（[Studio](https://studio.design/ja/whats-new/unauthorized-access-2026-10-form)）
+- 【2026-12-07追記】取りこぼし分：Studioは11月4日（5時01分）、個人情報保護委員会への連名報告の申し込み受付を始め、受付期間を11月4日（水）〜11月18日（水）23時59分（日本時間）とした。11月19日に受付終了を告知し、期間内の申し込み内容は同社が取りまとめて同委員会へ提出する。期間内に申し込まず報告が必要な利用者は、自分で個別に報告する（[Studio フォーム機能の利用者向け案内](https://studio.design/ja/whats-new/unauthorized-access-2026-10-form)、[Studioの案内ページ](https://studio.design/ja/security/notice/2026-10-incident)）。同委員会への提出が完了したかは、12月7日時点で案内されていない。
 
 ### わかっていないこと
 
@@ -121,6 +122,8 @@ description: "ノーコードWeb制作ツール「Studio」を運営するStudio
 | 2026-10-21（水） | 北九州市が「北九州イノベーションゲート2026」の応募企業5社・延べ9件を発表（[北九州市](https://www.city.kitakyushu.lg.jp/files/001234959.pdf)） |
 | 2026-10-22（木） | デジタル庁が、2021年5月〜2023年3月のフォーム（一般的なご意見最大8,833件など）とStudioアカウント35件を発表（[デジタル庁](https://www.digital.go.jp/press/a0a8f66c-b32d-4695-9372-bcd5d4280f22)）。長野県が3事業計341件、田村市が465件を発表（[長野県](https://www.pref.nagano.lg.jp/rodokoyo/happyou/r081022_studio_huseiaccess.html)、[福島民友](https://www.minyu-net.com/news/detail/2026102308400856339)） |
 | 2026-10-28（水） | Studioが、個人情報保護委員会への連名報告の申し込み受付を11月上旬に始める予定と案内。受付期間内に申し込みがなければ連名報告の対象外になるとした（[Studio](https://studio.design/ja/whats-new/unauthorized-access-2026-10-form)） |
+| 2026-11-04（水） | 連名報告の申し込み受付を開始（11月18日23:59まで）（【2026-12-07追記】取りこぼし分） | [Studio](https://studio.design/ja/whats-new/unauthorized-access-2026-10-form) |
+| 2026-11-19（木） | 連名報告の申し込み受付の終了を告知。期間内の申し込みは同社が取りまとめて提出（【2026-12-07追記】取りこぼし分） | 同 |
 
 ## 発表内容の整理
 
@@ -257,3 +260,4 @@ Luupの対象には、現在はStudio以外のシステムで運用している�
 47. [Studio株式会社への不正アクセスによる個人情報漏洩の可能性について（北九州市、2026-10-21、PDF）](https://www.city.kitakyushu.lg.jp/files/001234959.pdf)
 48. [Studio株式会社で発生した不正アクセスに伴う個人情報漏えいの可能性について（長野県、2026-10-22）](https://www.pref.nagano.lg.jp/rodokoyo/happyou/r081022_studio_huseiaccess.html)
 49. [田村市、個人情報465件漏えいの可能性　「Studio」不正アクセス問題（福島民友、2026-10-23）](https://www.minyu-net.com/news/detail/2026102308400856339)
+50. [【重要】フォーム機能をご利用のお客様へ：個人情報保護委員会へのご報告についてのご案内（Studio、2026-11-19更新）](https://studio.design/ja/whats-new/unauthorized-access-2026-10-form)
