@@ -294,6 +294,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-07 [Alibaba Cloud ― 公式CLIへの応答でAIエージェントに環境情報を要求](posts/2026-12-07-alibaba-cloud-cli-prompt-injection-ai-agent-attestation.md)
+- 2026-12-07 [LGエナジーソリューション ― サイバー攻撃で全世界の生産を停止](posts/2026-12-07-lg-energy-solution-cyberattack-global-production-halt.md)
+- 2026-12-07 [Redwire ― 委託先から盗んだデータの本人に直接メールして恐喝](posts/2026-12-07-redwire-extortion-emails-victims-lifestance-liberty-mutual.md)
 - 2026-12-06 [Mixpanel ― Webアプリの外部OSSの脆弱性を突かれ不正アクセス](posts/2026-12-06-mixpanel-web-app-oss-vuln-credentials-revoked.md)
 - 2026-12-06 [UltraMob ― イタリア製スパイウェアがApp Storeで約半年配布](posts/2026-12-06-ultramob-italian-spyware-app-store-ios-shortcut.md)
 - 2026-12-05 [DoorDash ― AIツールを使った不正アクセスで利用者情報が漏えい](posts/2026-12-05-doordash-ai-tools-user-data-breach.md)
