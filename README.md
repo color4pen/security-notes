@@ -466,6 +466,7 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-07 [Microsoft Exchange ― OWAの未修正の欠陥が悪用、緩和策を再適用](posts/2026-12-07-exchange-owa-cve-2026-145693-zero-day-exploited.md)
 - 2026-12-05 [Acronis Backup ― cPanel・Plesk用プラグインの欠陥が悪用](posts/2026-12-05-acronis-backup-cpanel-plesk-cve-2026-87887-exploited.md)
 - 2026-12-05 [PingIDM ― ログイン済み利用者が権限を越えられる欠陥が悪用](posts/2026-12-05-pingidm-cve-2026-80325-80326-exploited-kev.md)
 - 2026-12-05 [Veeam Service Provider Console ― 8月修正の欠陥が悪用](posts/2026-12-05-veeam-vspc-cve-2026-58072-58073-exploited.md)
