@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-07 [産総研 ― 情報システムに不正アクセス、役職員や外部関係者の情報が漏えいの可能性](posts/2026-12-07-aist-information-system-unauthorized-access-personal-data.md)
+- 2026-12-07 [アクル ― 不正ログイン対策サービスの分析システムに不正アクセス](posts/2026-12-07-akuru-asuka-account-protection-data-analysis-system-breach.md)
+- 2026-12-07 [イード「marble ASP」 ― 購入画面の改ざんでカード情報が流出した可能性](posts/2026-12-07-iid-marble-asp-checkout-page-tampering-card-data.md)
+- 2026-12-07 [ジョーシス ― 不正アクセスで利用企業のSaaS連携用アクセスキーが窃取の可能性](posts/2026-12-07-josys-saas-integration-access-keys-unauthorized-access.md)
+- 2026-12-07 [シグマ ― 委託先「i-entry」への不正アクセスで顧客情報が漏えいの可能性](posts/2026-12-07-sigma-scala-i-entry-unauthorized-access-customer-data.md)
 - 2026-12-06 [ボートレース多摩川「是政式ポイント生活」 ― メールアドレスとパスワードが流出](posts/2026-12-06-boatrace-tamagawa-koremasa-point-site-credentials-leak.md)
 - 2026-12-06 [クルーズ ― クラウド環境に不正アクセス、宿泊者の旅券番号などが流出](posts/2026-12-06-crooz-cloud-server-unauthorized-access-passport-data-leak.md)
 - 2026-12-06 [北陸電力「ほくリンク」 ― 不正アクセスの疑いでポイントが減りシステム停止](posts/2026-12-06-hokuriku-electric-hokulink-points-unauthorized-access.md)
