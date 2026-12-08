@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-08 [厚生労働省 ― 臨床研究審査委員会の申請書類が漏えいの恐れ](posts/2026-12-08-mhlw-crb-application-system-unauthorized-access.md)
+- 2026-12-08 [NHNテコラス ― 管理サーバーに不正アクセス、Cygamesのゲームが停止](posts/2026-12-08-nhn-techorus-management-server-cygames-maintenance.md)
+- 2026-12-08 [ODK「KIZUNA-X」 ― アクセス制御の不備で証券口座情報が閲覧された可能性](posts/2026-12-08-odk-kizuna-x-pwm-securities-access-control-flaw.md)
+- 2026-12-08 [オロ「applog」 ― 不正アクセスで連携先SaaSの認証情報が漏えい](posts/2026-12-08-oro-applog-saas-credentials-leak.md)
+- 2026-12-08 [西武HD「SEIBU PRINCE CLUB」 ― 不正アクセスで会員情報が漏えい](posts/2026-12-08-seibu-prince-club-member-data-unauthorized-access.md)
 - 2026-12-07 [産総研 ― 情報システムに不正アクセス、役職員や外部関係者の情報が漏えいの可能性](posts/2026-12-07-aist-information-system-unauthorized-access-personal-data.md)
 - 2026-12-07 [アクル ― 不正ログイン対策サービスの分析システムに不正アクセス](posts/2026-12-07-akuru-asuka-account-protection-data-analysis-system-breach.md)
 - 2026-12-07 [イード「marble ASP」 ― 購入画面の改ざんでカード情報が流出した可能性](posts/2026-12-07-iid-marble-asp-checkout-page-tampering-card-data.md)
