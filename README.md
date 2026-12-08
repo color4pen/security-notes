@@ -299,6 +299,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-08 [Apereo CAS ― LLMを使う攻撃者が3社のSSOサーバーに侵入](posts/2026-12-08-apereo-cas-llm-assisted-intrusions-totp-seeds.md)
+- 2026-12-08 [HashiCorp ― CIで不正な活動、新しいリリースを一時制限](posts/2026-12-08-hashicorp-ci-bot-accounts-release-credentials.md)
+- 2026-12-08 [NHN Cloud ― 韓国の国家AIデータセンターに侵入、ハイパーバイザーが感染](posts/2026-12-08-nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach.md)
 - 2026-12-07 [Alibaba Cloud ― 公式CLIへの応答でAIエージェントに環境情報を要求](posts/2026-12-07-alibaba-cloud-cli-prompt-injection-ai-agent-attestation.md)
 - 2026-12-07 [LGエナジーソリューション ― サイバー攻撃で全世界の生産を停止](posts/2026-12-07-lg-energy-solution-cyberattack-global-production-halt.md)
 - 2026-12-07 [Redwire ― 委託先から盗んだデータの本人に直接メールして恐喝](posts/2026-12-07-redwire-extortion-emails-victims-lifestance-liberty-mutual.md)
