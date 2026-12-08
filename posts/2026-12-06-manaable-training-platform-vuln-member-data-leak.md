@@ -1,6 +1,7 @@
 ---
 title: "manaable ― 研修プラットフォームの脆弱性を突かれ受講者情報が漏えいの可能性"
 date: 2026-12-06
+updated: 2026-12-08
 region: domestic
 status: ongoing
 issue: 254
@@ -22,6 +23,12 @@ description: "研修プラットフォーム「manaable」は12月2日、11月25
 - 同社は該当機能を完全に停止し、12月2日5時ごろにコードレベルで削除した。12月2日に個人情報保護委員会へ速報を出し、全機能で権限の確認に不足がないかを点検している（同）。
 - 利用団体の側でも公表が続いている。岐阜県は12月4日、県が看護職員向け研修を委託する岐阜県看護協会の利用する外部サービスで漏えいの可能性があると発表した（[岐阜県](https://www.pref.gifu.lg.jp/site/pressrelease/530598.html)）。福岡県看護協会（[第1報、12/4](https://www.fukuoka-kango.or.jp/information/2645/detail)）、大分県看護協会（[第2報、12/5](https://www.oita-kango.com/news/news-3521/)）、埼玉県看護協会（[同会](https://www.nurse-saitama.jp/topics/33751)）も告知を出している。
 - 鳥取県は12月4日、県看護協会が利用する研修管理システムへの不正ログインで看護職員の個人情報が最大約2千件漏えいした可能性があると発表した（[日本海新聞（12/4）](https://www.nnn.co.jp/articles/-/840675)）。県看護協会は12月5日、漏えいの可能性があるのはシステムを利用した県内の看護職員約6千人と発表した（[日本海新聞（12/6）](https://www.nnn.co.jp/articles/-/841222)）。
+
+### わかったこと
+
+- 【2026-12-08追記】manaableの運営会社は12月7日にお知らせを更新し、専用ダイヤル（0120-426-647、平日10〜18時、12月8日受付開始）を設けた。問い合わせ時には利用団体名を伝えるよう求めている。また、manaableへの登録（メール認証）を済ませていない人の情報にはメールアドレスは含まれないこと、支払履歴とログイン履歴は対象に含まれないことを示した（[manaable（12/7更新）](https://corp.manaable.com/news/2026/news20261202.html)）。
+- 【2026-12-08追記】取りこぼし分：日本精神科看護協会は12月5日、会員管理システムからmanaableへ会員情報を連携していたため、自分でmanaableに登録していない会員も対象になりうると発表した。その場合、メールアドレスは含まれず、メールでの案内も届かないとしている（[日本精神科看護協会（PDF）](https://jpna.jp/cms/wp-content/uploads/2026/12/JPNA_20261205.pdf)）。
+- 【2026-12-08追記】福岡県看護協会は12月7日に第2報、12月8日に第3報を出し、第3報でmanaable側のコールセンターの情報を載せた（[福岡県看護協会（第3報）](https://www.fukuoka-kango.or.jp/information/2645/detail)）。
 
 ### わかっていないこと
 
@@ -57,6 +64,8 @@ description: "研修プラットフォーム「manaable」は12月2日、11月25
 | 2026-12-03 | 対象団体へ報告。第1報を更新 | 同 |
 | 2026-12-04 | 岐阜県、鳥取県、福岡県看護協会などが公表 | [岐阜県](https://www.pref.gifu.lg.jp/site/pressrelease/530598.html)、[日本海新聞](https://www.nnn.co.jp/articles/-/840675)、[福岡県看護協会](https://www.fukuoka-kango.or.jp/information/2645/detail) |
 | 2026-12-05 | 鳥取県看護協会が約6千人と発表。大分県看護協会が第2報 | [日本海新聞](https://www.nnn.co.jp/articles/-/841222)、[大分県看護協会](https://www.oita-kango.com/news/news-3521/) |
+| 2026-12-05 | 日本精神科看護協会が、会員管理システムから連携した未登録の会員も対象になりうると公表（【2026-12-08追記】取りこぼし分） | [日本精神科看護協会（PDF）](https://jpna.jp/cms/wp-content/uploads/2026/12/JPNA_20261205.pdf) |
+| 2026-12-07 | manaableがお知らせを更新し、専用ダイヤル（12月8日受付開始）を設置。メール認証未了の人はメールアドレスを含まないと説明（【2026-12-08追記】） | [manaable](https://corp.manaable.com/news/2026/news20261202.html) |
 
 ## 考察
 
@@ -81,3 +90,5 @@ description: "研修プラットフォーム「manaable」は12月2日、11月25
 - [埼玉県看護協会「本会の委託先（manaable株式会社）における個人情報漏えいの可能性について」](https://www.nurse-saitama.jp/topics/33751)
 - [日本海新聞「鳥取県看護協会利用の看護職員向け研修管理システムに不正ログイン」（2026-12-04）](https://www.nnn.co.jp/articles/-/840675)
 - [日本海新聞「鳥取県内の看護職員６千人分個人情報が漏えいか」（2026-12-06）](https://www.nnn.co.jp/articles/-/841222)
+- [日本精神科看護協会のお知らせ（2026-12-05、PDF）](https://jpna.jp/cms/wp-content/uploads/2026/12/JPNA_20261205.pdf)
+- [福岡県看護協会「本会が利用する研修管理システム「manaable」への不正アクセスによる個人情報漏えいの可能性について（第3報）」（2026-12-08）](https://www.fukuoka-kango.or.jp/information/2645/detail)

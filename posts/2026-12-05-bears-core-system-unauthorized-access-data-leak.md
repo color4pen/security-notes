@@ -1,6 +1,7 @@
 ---
 title: "ベアーズ ― 基幹システムに不正アクセス、顧客と従業員の情報が漏えい"
 date: 2026-12-05
+updated: 2026-12-08
 region: domestic
 status: ongoing
 issue: 252
@@ -21,6 +22,10 @@ description: "家事代行のベアーズは12月4日、基幹システムへの
 - 決済に必要なクレジットカード情報は保持しておらず、漏えいはない（同）。
 - 対象者には個別にメールで連絡する。原因究明と再発防止を進めている（同）。
 - ベアーズは11月17日、Web接客・メール配信などに使っていた外部サービス「KARTE」の提供会社プレイドへの不正アクセスで、一部顧客の顧客ID・メールアドレス・電話番号が漏えいしたと発表していた。その時点では、同社が管理するデータベースへの不正アクセスを示す事象は確認されていないとしていた（[ベアーズ（11/17）](https://www.happy-bears.com/news/detail35884/)、本サイトの[KARTEの記事](/security-notes/notes/2026-11-13-plaid-karte-unauthorized-access-all-services-suspended/)）。今回の発表は、自社の基幹システムへの不正アクセスについてのもの。
+
+### わかったこと
+
+- 【2026-12-08追記】委託元の自治体の公表が出た。東京都中央区は12月4日、ひとり親家庭ホームヘルプサービス（家事援助）の対象者14件について、氏名・住所・電話番号・メールアドレス・生年月日・口座情報・鍵管理情報が対象と公表した（[中央区](https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html)）。港区は12月7日、「産前産後家事・育児支援サービス」などの利用者426名の個人情報（氏名・住所・生年月日・電話番号・メールアドレス・口座情報・鍵管理情報。項目は人により異なる）が流出した可能性があると発表し、新規利用者の登録を止めている（[港区](https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261207_2.html)）。大阪府高槻市も12月7日、産前産後育児サポート事業の利用者の氏名・住所・電話番号・メールアドレス・生年月日の漏えいを公表した（件数の記載なし）（[高槻市](https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html)）。
 
 ### わかっていないこと
 
@@ -56,6 +61,7 @@ description: "家事代行のベアーズは12月4日、基幹システムへの
 | 2026-12-02 | 異常を検知。アクセス経路の遮断、認証情報の変更 | 同 |
 | 2026-12-03 | 個人情報が不正に取得されていたことが判明 | 同 |
 | 2026-12-04 | 183,886人分の漏えいを公表 | 同 |
+| 2026-12-04〜12-07 | 中央区（14件）、港区（426名）、高槻市が、委託事業の利用者情報の漏えい（可能性）を公表（【2026-12-08追記】） | [中央区](https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html)、[港区](https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261207_2.html)、[高槻市](https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html) |
 
 ## 考察
 
@@ -76,3 +82,6 @@ description: "家事代行のベアーズは12月4日、基幹システムへの
 - [ベアーズ「株式会社ベアーズについて」](https://www.happy-bears.com/company/)
 - [日本経済新聞「家事代行のベアーズ、氏名や住所など18万人分漏洩 不正アクセス」（2026-12-05）](https://www.nikkei.com/article/DGXZQOUC04CHX0U6A201C2000000/)
 - [NHKニュース「家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい」（2026-12-04）](https://news.web.nhk/newsweb/na/nd-20261204de86630)
+- [中央区「ひとり親家庭ホームヘルプサービス（家事援助）における不正アクセスに関するお知らせ（12月4日更新）」](https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html)
+- [港区「「産前産後家事・育児支援サービス」等の委託先への不正アクセスによる個人情報の漏えいについて」（2026-12-07）](https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261207_2.html)
+- [高槻市「高槻市産前産後育児サポート事業の委託事業者への不正アクセスによる個人情報漏えいについて」（2026-12-07）](https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html)

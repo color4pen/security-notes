@@ -1,7 +1,7 @@
 ---
 title: "プレイド「KARTE」 ― 不正アクセスを検知し全機能を停止"
 date: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-08
 region: domestic
 status: ongoing
 issue: 169
@@ -133,6 +133,10 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 - 【2026-12-07追記】取りこぼし分（金融・保険・公営くじ）：東京海上日動火災保険・東京海上日動あんしん生命は11月27日、社内管理用のユーザー識別ID最大2,472件（個人を特定できる情報は含まない）の漏えいを公表した（[東京海上日動（PDF）](https://www.tokiomarine-nichido.co.jp/company/release/pdf/261127_01.pdf)）。東京海上ダイレクト損保は同日、お客さま番号261件と、社員を含む関係者の氏名・メールアドレス130件（いずれも可能性のある件数）を公表した（[東京海上ダイレクト](https://www.e-design.net/company/news/2026/2026_11_27.html)）。オリックス銀行は11月25日、eダイレクト預金・不動産投資ローン利用者の一部について、社内でお客さまを識別する変換済みの識別子 最大164件を公表した（[オリックス銀行（PDF）](https://www.orixbank.co.jp/contents/news/assets/press_orixbank_20261125.pdf)）。マネーフォワードエックスの「Mikatano」経由では、八十二長野銀行（11月20日、メールアドレス）、栃木銀行（11月20日、最大530先のメールアドレスと固有識別子）、多摩信用金庫（11月20日現在、固有識別子1,269件、うちメールアドレスも含むもの1,123先）、四国銀行（11月24日、固有識別子とメールアドレス）、徳島大正銀行（11月24日、最大350先のメールアドレスと固有識別子）が公表した（[八十二長野銀行](https://www.82bank.co.jp/news/2026/20261120_2.html)、[栃木銀行（PDF）](https://www.tochigibank.co.jp/showimage/pdf?fileNo=3672)、[多摩信用金庫](https://ask-tamashin.dga.jp/priority/detail.html?id=7897)、[四国銀行](https://www.shikokubank.co.jp/info/post_208.html)、[徳島大正銀行（PDF）](https://www.tokugin.co.jp/info/pdf/mikatano_261124.pdf)）。全国都道府県及び全指定都市（宝くじ）は11月19日、分析用会員ID 60,000件の漏えいを公表した（[宝くじ公式サイト（PDF）](https://www.takarakuji-preliminary.jp/newsrelease_20261119.pdf)）。
 - 【2026-12-07追記】取りこぼし分（小売・サービス）：ポーラ（11月20日、氏名とPOLA ID 56,349件）、QVCジャパン（11月27日、氏名等を含む顧客情報57,595件）、国分グループ本社（11月26日、「ROJIオンライン」の氏名・メールアドレス・電話番号607件と氏名・メールアドレス7,983件の計8,590件）、アメアスポーツジャパン（11月27日、サロモン公式オンラインストア会員4,456名の氏名・住所・電話番号・メールアドレス）、エアークローゼット（11月18日、11月25日追記で退会者を含むと明記。50,990名のメールアドレス・氏名）、SIRE（11月18日、ECHOES会員 最大約3万件。メールアドレスは全員、氏名・住所・電話番号は登録者のみ）、BEAD（2021年7月〜2022年12月に利用。11月17日時点で「TIREHOOD」のメールアドレス・電話番号・会員番号・郵便番号7,985件）、アレックス（11月25日、「レンタマ」の7,069件。うち2,902件は氏名・メールアドレス・会員ID、4,167件は会員IDのみ）、やのまん（11月25日、紐づけテーブル機能のデータ771件の氏名・メールアドレス・電話番号の流出の可能性）、インテージ（12月1日に対象を確定。「ショピレコ」利用者204,616人の識別ID・生年月・年齢・性別コード・都道府県コード）が公表した（[ポーラ](https://www.pola.co.jp/notice/unauthorized-access-20261120/index.html)、[QVCジャパン](https://corporate.qvc.jp/newsroom/pressrelease/20261127/)、[国分グループ本社](https://www.kokubu.co.jp/news/2026/detail/1126170000.html)、[サロモン](https://salomon.jp/blogs/news/2611-karte)、[エアークローゼット](https://corp.air-closet.com/news/notice/261118/)、[SIRE（PDF）](https://pro-open-s301echoes.s3.ap-northeast-1.amazonaws.com/pdf/20261118.pdf)、[BEAD](https://bead-inc.jp/news/2026112001/)、[レンタマ](https://rentama.jp/news/1)、[やのまん](https://www.yanoman.co.jp/news/20261125/)、[インテージ](https://www.intage.co.jp/news/9137/)）。
 - 【2026-12-07追記】取りこぼし分（教育・不動産・自治体ほか）：グロービス（11月24日、資料請求・説明会申込者や受講者のメールアドレス・性別。サイト内の行動データなども対象の可能性が高い）、東京建物（11月20日、「TOFROM App for workers」登録者 最大4,235件の氏名・メールアドレス・勤務先の会社名・部署名）、長崎国際観光コンベンション協会（11月20日、長崎市公式観光サイト「travel nagasaki」の登録者48件とテスト用登録47件の氏名・メールアドレス・生年月日・性別）、奈良県（11月20日、職員研修システムなどのメールアドレス計40件）、KG情報（11月17日、「賃貸スタイル」など自社サイト利用者の情報の漏えいは確認されず、検証用テストデータに含まれていた従業員の情報が漏えい）が公表した（[グロービス](https://globis.co.jp/news/other/13870-2026-11-24/)、[東京建物（PDF）](https://tatemono.com/news/images/fc4526c302ceff0b7afeddbe3040588a.pdf)、[DMO NAGASAKI](https://www.at-nagasaki.jp/dmo/news/1467)、[奈良県](https://www.pref.nara.lg.jp/n026/p155038.html)、[KG情報（PDF）](https://www.kg-net.co.jp/upload/Ir/2026_11/ZBGZieF2x98Mr6cm4Wv7EwI58qzAAHZYmZdOwWts.pdf)）。
+- 【2026-12-08追記】リクルートは12月7日、『Air ビジネスツールズ』の第二報で、漏えいした可能性のある件数を最大133万件（12月4日時点）と発表した。11月20日の初報では最大約190万件としていた。項目は店舗の電話番号、登録者名、管理用ID、店舗名、所在都道府県、業種で、決済情報やパスワードは含まれない。対象の事業者には12月7日からメール等で順次連絡しているという（[Airペイ FAQ（第二報）](https://faq.airpayment.jp/hc/ja/articles/65031820892313)）。
+- 【2026-12-08追記】育児情報アプリ「ママリ」を運営するコネヒトは12月7日、11月23日にプレイドから報告を受け、ママリの会員管理番号17,233件が漏えいした可能性があると発表した。ユーザーネーム、地域、子どもの情報、利用履歴は含まれないとしている（[コネヒト](https://www.connehito.com/news/connehito6-1)）。
+- 【2026-12-08追記】取りこぼし分：エン（旧エン・ジャパン）は11月27日の第二報で、11月18日の第一報（エン転職の求職者情報545件、ミドルの転職の企業情報12,474件）に加え、新たにエン転職821件、エン カイシャの評判613件、ミドルの転職の求職者情報200件・企業情報87件、AMBIの企業情報39件、フリーランススタート17件が対象と判明したと発表した（[エン（PDF）](https://corp.en-japan.com/newsrelease/2026/20261127_info_karte.pdf)）。
+- 【2026-12-08追記】読売新聞は12月8日、流出した利用者情報が計2億件を超える可能性があると報じた（報道。[読売新聞（dメニューニュース）](https://topics.smt.docomo.ne.jp/article/yomiuri/business/yomiuri-20261208-GYT1T00006)）。プレイド自身は総件数を公表していない。
 
 ### わかっていないこと
 
@@ -223,6 +227,8 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 | 2026-11-17〜11-27 | ポーラ、QVCジャパン、国分、サロモン、エアークローゼット、SIRE、BEAD、レンタマ、やのまん、グロービス、東京建物、奈良県、東京海上日動、東京海上ダイレクト、オリックス銀行、Mikatano利用の地銀・信金5行庫、宝くじなどが公表（【2026-12-07追記】取りこぼし分） | [ポーラ](https://www.pola.co.jp/notice/unauthorized-access-20261120/index.html)、[QVCジャパン](https://corporate.qvc.jp/newsroom/pressrelease/20261127/)、[東京海上日動（PDF）](https://www.tokiomarine-nichido.co.jp/company/release/pdf/261127_01.pdf) ほか |
 | 2026-12-01 | インテージが「ショピレコ」の対象を204,616人で確定（【2026-12-07追記】取りこぼし分） | [インテージ](https://www.intage.co.jp/news/9137/) |
 | 2026-12-04 | イトキンが第2報（会員番号・メールアドレス、生年月日は対象外）、PHONE APPLIが第2報（ユーザー識別ID446件に確定）（【2026-12-07追記】） | [イトキン](https://www.itokin.com/news/important/-karte-20261113karte-20261115-20261127.html)、[PHONE APPLI](https://phoneappli.net/2026/12/20261204-news.html) |
+| 2026-12-07 | リクルート（Air ビジネスツールズ）が第二報で件数を最大133万件に更新、コネヒト（ママリ）が17,233件を公表（エンの11月27日第二報は【2026-12-08追記】取りこぼし分）（【2026-12-08追記】） | [Airペイ FAQ](https://faq.airpayment.jp/hc/ja/articles/65031820892313)、[コネヒト](https://www.connehito.com/news/connehito6-1)、[エン（PDF）](https://corp.en-japan.com/newsrelease/2026/20261127_info_karte.pdf) |
+| 2026-12-08 | 読売新聞が、流出した利用者情報は計2億件を超える可能性があると報道（報道。【2026-12-08追記】） | [読売新聞（dメニューニュース）](https://topics.smt.docomo.ne.jp/article/yomiuri/business/yomiuri-20261208-GYT1T00006) |
 
 ## 発表内容の整理
 
@@ -459,3 +465,7 @@ description: "プレイドは11月13日、CXプラットフォーム「KARTE」�
 - [長崎国際観光コンベンション協会「長崎市公式観光サイト「travel nagasaki」における個人情報の漏えいについて」（2026-11-20）](https://www.at-nagasaki.jp/dmo/news/1467)
 - [奈良県（2026-11-20）](https://www.pref.nara.lg.jp/n026/p155038.html)
 - [KG情報（2026-11-17、PDF）](https://www.kg-net.co.jp/upload/Ir/2026_11/ZBGZieF2x98Mr6cm4Wv7EwI58qzAAHZYmZdOwWts.pdf)
+- [リクルート『Air ビジネスツールズ』が利用する外部サービスへの不正アクセスに関するお知らせ（第二報）（2026-12-07）](https://faq.airpayment.jp/hc/ja/articles/65031820892313)
+- [コネヒト「当社が利用する外部サービス「KARTE」への不正アクセスに関するお知らせ」（2026-12-07）](https://www.connehito.com/news/connehito6-1)
+- [エン「当社が利用する外部サービスへの不正アクセスによる個人情報漏えいに関するお知らせ（第二報）」（2026-11-27、PDF）](https://corp.en-japan.com/newsrelease/2026/20261127_info_karte.pdf)
+- [読売新聞「「カルテ」情報流出の影響拡大、２億件超す可能性」（2026-12-08、dメニューニュース）](https://topics.smt.docomo.ne.jp/article/yomiuri/business/yomiuri-20261208-GYT1T00006)
