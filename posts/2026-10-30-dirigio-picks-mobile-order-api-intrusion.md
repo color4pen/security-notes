@@ -1,9 +1,9 @@
 ---
 title: "DIRIGIO「PICKS」 ― モバイルオーダーのAPIに不正アクセス"
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-08
 region: domestic
-status: ongoing
+status: concluded
 issue: 97
 tags: [DIRIGIO, PICKS, サーティワン, SUBWAY, 不正アクセス, 個人情報漏えい, 委託先, API]
 description: "モバイルオーダー基盤「PICKS」を提供するDIRIGIOで2026年10月27日にシステムAPIへの不正アクセスが検知され、全サービスが緊急停止した。利用ブランドの発表では、サーティワンで最大8174名（注文9799件）、SUBWAYで7名、DEAN & DELUCAで3名の氏名・メールアドレスなどが漏えい、または漏えいの可能性があり、カード情報は含まれない。"
@@ -20,6 +20,7 @@ description: "モバイルオーダー基盤「PICKS」を提供するDIRIGIOで
 - SUBWAYを運営するWATAMI FAST CASUAL MANAGEMENTは、3店舗・注文7件・7名分の氏名・メールアドレス・電話番号・生年月日・性別と注文内容が流出した可能性があると発表した。カード情報、会員ID、配送先情報は対象外（[SUBWAY](https://subway.co.jp/news/bhi2h9kf00mf)）。
 - DEAN & DELUCAを運営するウェルカムは10月27日、LINEミニアプリのモバイルオーダーで注文データ4件・3名分の氏名・メールアドレス・会員IDと注文情報が漏えいしたと発表した（[DEAN & DELUCA](https://www.deandeluca.co.jp/deandeluca_news/detail/59)）。
 - SUBWAYは10月29日の更新で、DIRIGIOが原因箇所への対策と外部の診断ツールによる脆弱性診断を行ったとして、同日から順次注文受付を再開するとした（[SUBWAY](https://subway.co.jp/news/bhi2h9kf00mf)）。
+- 【2026-12-08追記】最後の公式発表（2026-10-29）から14日間続報がないため、追跡を終了。未判明の点は「わかっていないこと」のとおり。
 
 ### わかっていないこと
 
