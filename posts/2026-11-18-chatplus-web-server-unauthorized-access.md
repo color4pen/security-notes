@@ -3,7 +3,7 @@ title: "チャットプラス ― ChatPlusなどのWebサーバーに不正ア�
 date: 2026-11-18
 updated: 2026-12-08
 region: domestic
-status: ongoing
+status: concluded
 issue: 189
 tags: [チャットプラス, ChatPlus, AI AgentPlus, FAQPlus, 不正アクセス, 個人情報漏えい, SaaS, 委託先]
 description: "チャットボット「ChatPlus」「AI AgentPlus」「FAQPlus」で使う一部のWebサーバーが11月13日に不正アクセスを受け、利用企業から預かる個人データが閲覧・取得された可能性があるとチャットプラス（東証グロース）が発表した。検知は4日後の17日で、漏えいの有無と範囲は調査中、サービスは通常どおり稼働している。"
@@ -23,6 +23,7 @@ description: "チャットボット「ChatPlus」「AI AgentPlus」「FAQPlus」
 - 同社や関係先を装った不審なメールへの注意を呼びかけ、メールでパスワードの入力を求めることはないとしている（同）。
 - 業績への影響は精査中（[適時開示](https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20261117/g8j03i/140120261117582334.pdf)）。
 - 【2026-11-18夕追記】利用企業側の公表が始まった。スガツネ工業は11月18日、「有人チャット」の運営に使うChatPlusについてチャットプラスから報告を受け、ChatPlusの利用を通じて預かった個人情報が第三者に閲覧または取得された可能性があると発表した。項目・件数・対象期間と漏えいの有無はチャットプラスが調査中で、別システムの「AIチャット」は影響を受けていないとしている（[スガツネ工業（PDF）](https://www.sugatsune.co.jp/pdf/20261118sugatsune_8c3f72a1d90e4b65.pdf)）。
+- 【2026-12-08追記】最後の公式発表（2026-11-17）から14日間続報がないため、追跡を終了。未判明の点は「わかっていないこと」のとおり。
 
 ### わかったこと
 
