@@ -474,6 +474,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-11 [.NET Framework ― ASP.NETの欠陥が悪用され、JPCERT/CCが注意喚起](posts/2026-12-11-dotnet-framework-nemesiis-cve-2026-142748-iis-exploited.md)
+- 2026-12-11 [F5 BIG-IP APM ― VDI機能の欠陥が悪用され、コード実行](posts/2026-12-11-f5-big-ip-apm-vdi-cve-2026-145717-rce-exploited.md)
+- 2026-12-11 [FortiManager・FortiAnalyzer ― 認証を回避する欠陥が悪用](posts/2026-12-11-fortimanager-fortianalyzer-cve-2026-147577-auth-bypass-exploited.md)
 - 2026-12-07 [Microsoft Exchange ― OWAの未修正の欠陥が悪用、緩和策を再適用](posts/2026-12-07-exchange-owa-cve-2026-145693-zero-day-exploited.md)
 - 2026-12-05 [Acronis Backup ― cPanel・Plesk用プラグインの欠陥が悪用](posts/2026-12-05-acronis-backup-cpanel-plesk-cve-2026-87887-exploited.md)
 - 2026-12-05 [PingIDM ― ログイン済み利用者が権限を越えられる欠陥が悪用](posts/2026-12-05-pingidm-cve-2026-80325-80326-exploited-kev.md)
