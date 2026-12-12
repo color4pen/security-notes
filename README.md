@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-12 [学研「Gakken ID」 ― 脆弱性を突かれ会員の個人情報が漏えい](posts/2026-12-12-gakken-id-portal-vuln-member-data-leak.md)
+- 2026-12-12 [モンベル ― 公式サイトに不正アクセス、会員情報とカード情報の一部が漏えい](posts/2026-12-12-montbell-website-file-upload-vuln-customer-data-leak.md)
+- 2026-12-12 [日刊スポーツ ― 新聞製作システムに障害、受託する他紙の番組表に影響](posts/2026-12-12-nikkansports-newspaper-production-system-ransomware.md)
+- 2026-12-12 [東京電力EP「くらしサポートサイト」 ― 社外サービス経由で顧客情報が漏えい](posts/2026-12-12-tepco-ep-kurashi-support-site-external-service-unauthorized-access.md)
+- 2026-12-12 [全国銀行個人信用情報センター ― 本人申告・開示システムに不正アクセス](posts/2026-12-12-zenginkyo-ksc-online-disclosure-system-unauthorized-access.md)
 - 2026-12-08 [厚生労働省 ― 臨床研究審査委員会の申請書類が漏えいの恐れ](posts/2026-12-08-mhlw-crb-application-system-unauthorized-access.md)
 - 2026-12-08 [NHNテコラス ― 管理サーバーに不正アクセス、Cygamesのゲームが停止](posts/2026-12-08-nhn-techorus-management-server-cygames-maintenance.md)
 - 2026-12-08 [ODK「KIZUNA-X」 ― アクセス制御の不備で証券口座情報が閲覧された可能性](posts/2026-12-08-odk-kizuna-x-pwm-securities-access-control-flaw.md)
