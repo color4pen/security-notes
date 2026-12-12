@@ -304,6 +304,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-12 [GitHub ― 汚染されたVS Code拡張から内部リポジトリが流出](posts/2026-12-12-github-nx-console-internal-repos-actions-secrets.md)
+- 2026-12-12 [PLUME CASTLE ― NetScalerにブートキット、SharePointのゼロデイも悪用](posts/2026-12-12-plume-castle-netscaler-flashhill-bootkit-sharepoint-zero-day.md)
+- 2026-12-12 [STRUVITE ― ネット公開のPLCで警報や安全設定を書き換え](posts/2026-12-12-struvite-turntag-ics-malware-rockwell-plc-tags.md)
 - 2026-12-08 [Apereo CAS ― LLMを使う攻撃者が3社のSSOサーバーに侵入](posts/2026-12-08-apereo-cas-llm-assisted-intrusions-totp-seeds.md)
 - 2026-12-08 [HashiCorp ― CIで不正な活動、新しいリリースを一時制限](posts/2026-12-08-hashicorp-ci-bot-accounts-release-credentials.md)
 - 2026-12-08 [NHN Cloud ― 韓国の国家AIデータセンターに侵入、ハイパーバイザーが感染](posts/2026-12-08-nhn-cloud-gwangju-ai-datacenter-gpu-driver-breach.md)
