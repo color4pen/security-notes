@@ -309,6 +309,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-13 [EVE Online ― ログイン基盤の内部認証情報を使われアカウント情報が流出](posts/2026-12-13-eve-online-login-service-internal-credential-account-data.md)
+- 2026-12-13 [Paragon ― タイ野党党首のiPhoneが選挙期間中に繰り返し感染](posts/2026-12-13-paragon-spyware-thai-opposition-leader-iphone.md)
+- 2026-12-13 [ShadowWraith ― 送られたC#をメモリ上でコンパイルして実行するバックドア](posts/2026-12-13-shadowwraith-secret-blizzard-dotnet-in-memory-csharp-backdoor.md)
 - 2026-12-12 [GitHub ― 汚染されたVS Code拡張から内部リポジトリが流出](posts/2026-12-12-github-nx-console-internal-repos-actions-secrets.md)
 - 2026-12-12 [PLUME CASTLE ― NetScalerにブートキット、SharePointのゼロデイも悪用](posts/2026-12-12-plume-castle-netscaler-flashhill-bootkit-sharepoint-zero-day.md)
 - 2026-12-12 [STRUVITE ― ネット公開のPLCで警報や安全設定を書き換え](posts/2026-12-12-struvite-turntag-ics-malware-rockwell-plc-tags.md)
