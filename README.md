@@ -490,6 +490,8 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-13 [Cisco Secure Email Gateway ― 細工したメールでroot権限を取られる欠陥が悪用](posts/2026-12-13-cisco-secure-email-gateway-cve-2026-131530-antispam-root-exploited.md)
+- 2026-12-13 [PAN-OS ― SAML認証の署名検証の欠陥が悪用](posts/2026-12-13-pan-os-cve-2026-0342-saml-signature-validation-exploited.md)
 - 2026-12-11 [.NET Framework ― ASP.NETの欠陥が悪用され、JPCERT/CCが注意喚起](posts/2026-12-11-dotnet-framework-nemesiis-cve-2026-142748-iis-exploited.md)
 - 2026-12-11 [F5 BIG-IP APM ― VDI機能の欠陥が悪用され、コード実行](posts/2026-12-11-f5-big-ip-apm-vdi-cve-2026-145717-rce-exploited.md)
 - 2026-12-11 [FortiManager・FortiAnalyzer ― 認証を回避する欠陥が悪用](posts/2026-12-11-fortimanager-fortianalyzer-cve-2026-147577-auth-bypass-exploited.md)
