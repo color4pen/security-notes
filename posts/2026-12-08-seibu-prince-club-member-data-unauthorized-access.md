@@ -1,6 +1,7 @@
 ---
 title: "西武HD「SEIBU PRINCE CLUB」 ― 不正アクセスで会員情報が漏えい"
 date: 2026-12-08
+updated: 2026-12-13
 region: domestic
 status: ongoing
 issue: 264
@@ -22,12 +23,16 @@ description: "西武ホールディングスと西武・プリンスホテルズ
 - SEIBU PRINCE CLUBは12月4日から不正アクセスへの対応として一部機能の緊急メンテナンスを行い（[SEIBU PRINCE CLUB（12/4）](https://club.seibugroup.jp/news-web/important-notice/27659/detail/)）、12月7日にはSEIBU PRINCE CLUBデスクの一部サービスを運用見直しのため停止した。マイページは従来どおり使える（[SEIBU PRINCE CLUB（12/7）](https://club.seibugroup.jp/news-web/important-notice/27662/detail/)）。
 - パスモは、SEIBU PRINCE CLUBにPASMO ID番号を登録している人はその番号が含まれる可能性があるとし、同社のシステムへの不正アクセスは発生していないと発表した（[パスモ「SEIBU PRINCE CLUB 会員情報への不正アクセスの公表を受けて」（12/7）](https://www.pasmo.co.jp/src/info/news/2026/1207000259.html)）。
 
+### わかったこと
+
+- 【2026-12-13追記】取りこぼし分：パスモは12月8日の第二報で、漏えいした情報にPASMO ID番号が含まれることを確認したと発表した。モバイルPASMO（Android）の一部機能が悪用されるとPASMOカードの情報を取得されるおそれがあるとして、カードの情報をAndroid端末に取り込む機能を12月7日に止めた。これまでに取り込んだ分には問題がなく、Apple PayのPASMOは影響を受けない（[パスモ 第二報](https://www.pasmo.co.jp/src/info/news/2026/1208000260.html)）。
+
 ### わかっていないこと
 
 - 会員情報を照会する仕組みに第三者が直接アクセスできた原因（認証や権限確認がどうなっていたか）。
 - 「興味・関心事」の登録内容が実際に書き換えられたか。
 - 11月19日より前に同様のアクセスがなかったか。
-- なりすまし連絡やポイントの不正利用などの二次被害の有無。
+- なりすまし連絡やポイントの不正利用などの二次被害の有無。（【2026-12-13追記】パスモは、モバイルPASMO〈Android〉への取り込み機能が悪用されるおそれがあるとして12月7日に停止した）
 - 止めた機能と一部サービスの再開時期。
 
 ### 関係しそうな既知の手口
@@ -56,6 +61,7 @@ description: "西武ホールディングスと西武・プリンスホテルズ
 | 2026-12-04 | Seibu Prince Global Rewardsのマイページ「興味・関心事」への不審なアクセスが判明し、登録・変更・削除機能を停止。その後、会員誌への不正アクセスも検知し、会員情報を照会する仕組みを呼び出す機能も停止 | 同 |
 | 2026-12-04 | SEIBU PRINCE CLUBが一部機能の緊急メンテナンスを告知 | [SEIBU PRINCE CLUB（12/4）](https://club.seibugroup.jp/news-web/important-notice/27659/detail/) |
 | 2026-12-07 | 約286万人分の漏えいを公表。SEIBU PRINCE CLUBデスクの一部サービスを停止。パスモも注意を呼びかけ | [西武HDほか（12/7）](https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf)、[SEIBU PRINCE CLUB（12/7）](https://club.seibugroup.jp/news-web/important-notice/27662/detail/)、[パスモ（12/7）](https://www.pasmo.co.jp/src/info/news/2026/1207000259.html) |
+| 2026-12-08 | パスモが第二報。PASMO ID番号が含まれることを確認し、カードからモバイルPASMO（Android）への取り込み機能を12月7日に停止したと公表（【2026-12-13追記】取りこぼし分） | [パスモ（12/8）](https://www.pasmo.co.jp/src/info/news/2026/1208000260.html) |
 
 ## 考察
 
@@ -76,3 +82,4 @@ description: "西武ホールディングスと西武・プリンスホテルズ
 - [パスモ「SEIBU PRINCE CLUB 会員情報への不正アクセスの公表を受けて」（2026-12-07）](https://www.pasmo.co.jp/src/info/news/2026/1207000259.html)
 - [Seibu Prince Global Rewards](https://www.seibuprince.com/ja/loyalty/)
 - [日本経済新聞「西武HD、会員サイトで個人情報漏洩　氏名や住所など約286万人分」（2026-12-07）](https://www.nikkei.com/article/DGXZQOUC079MQ0X01C26A2000000/)
+- [パスモ「SEIBU PRINCE CLUB 会員情報への不正アクセスの公表を受けて（第二報）」（2026-12-08）](https://www.pasmo.co.jp/src/info/news/2026/1208000260.html)
