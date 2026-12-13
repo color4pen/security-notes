@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-13 [bravesoft「eventos」 ― 管理画面に不正ログイン、利用企業の会員情報が流出](posts/2026-12-13-bravesoft-eventos-admin-unauthorized-login-member-data.md)
+- 2026-12-13 [ゴールドウイン ― ECシステムに不正アクセス、顧客情報が持ち出された可能性](posts/2026-12-13-goldwin-ec-system-unauthorized-access-customer-data.md)
+- 2026-12-13 [国税庁 ― 公売の電子入札システムに不正アクセス、入札者情報が漏えい](posts/2026-12-13-nta-koubai-e-bidding-system-unauthorized-access.md)
+- 2026-12-13 [NTT西日本「証明書発行サービス」 ― 不正アクセスで証明書が流出した可能性](posts/2026-12-13-ntt-west-certificate-issuance-service-unauthorized-access.md)
+- 2026-12-13 [カカクコム「食べログ」 ― 開発・検証環境に不正アクセス、データが流出](posts/2026-12-13-tabelog-dev-staging-partner-gateway-unauthorized-access.md)
 - 2026-12-12 [学研「Gakken ID」 ― 脆弱性を突かれ会員の個人情報が漏えい](posts/2026-12-12-gakken-id-portal-vuln-member-data-leak.md)
 - 2026-12-12 [モンベル ― 公式サイトに不正アクセス、会員情報とカード情報の一部が漏えい](posts/2026-12-12-montbell-website-file-upload-vuln-customer-data-leak.md)
 - 2026-12-12 [日刊スポーツ ― 新聞製作システムに障害、受託する他紙の番組表に影響](posts/2026-12-12-nikkansports-newspaper-production-system-ransomware.md)
