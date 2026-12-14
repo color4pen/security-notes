@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-14 [ANA ― 不正アクセスの試みを検知し、マイレージ会員サービスと国内貨物を停止](posts/2026-12-14-ana-mileage-club-unauthorized-access-attempt-services-suspended.md)
+- 2026-12-14 [カインズ ― リフォームサイトと会員管理システムに不正アクセス](posts/2026-12-14-cainz-reform-member-system-unauthorized-access.md)
+- 2026-12-14 [勤次郎 ― 運営するクラウドサービスに不正アクセス、サービスを停止](posts/2026-12-14-kinjiro-cloud-services-unauthorized-access-suspended.md)
+- 2026-12-14 [西松屋チェーン ― 「西松屋アプリ」のシステムに不正アクセス、会員情報が流出](posts/2026-12-14-nishimatsuya-app-system-unauthorized-access-member-data.md)
+- 2026-12-14 [ウォンテッドリー ― 第三者の不正アクセスを確認し、全サービスを停止](posts/2026-12-14-wantedly-unauthorized-access-all-services-suspended.md)
 - 2026-12-13 [bravesoft「eventos」 ― 管理画面に不正ログイン、利用企業の会員情報が流出](posts/2026-12-13-bravesoft-eventos-admin-unauthorized-login-member-data.md)
 - 2026-12-13 [ゴールドウイン ― ECシステムに不正アクセス、顧客情報が持ち出された可能性](posts/2026-12-13-goldwin-ec-system-unauthorized-access-customer-data.md)
 - 2026-12-13 [国税庁 ― 公売の電子入札システムに不正アクセス、入札者情報が漏えい](posts/2026-12-13-nta-koubai-e-bidding-system-unauthorized-access.md)
