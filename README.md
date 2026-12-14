@@ -314,6 +314,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-14 [Ledger ― 署名用乱数の偏りで秘密鍵が復元されうる欠陥、資金移動を呼びかけ](posts/2026-12-14-ledger-sdk-nonce-bias-taproot-key-recovery.md)
+- 2026-12-14 [StormBamboo ― ネパール洪水を装うメールでチベット関係者を狙う](posts/2026-12-14-stormbamboo-nepal-flood-phishing-headache-sliver.md)
+- 2026-12-14 [Zotero MCP ― 保守者のアカウントから不正な版がPyPIに公開](posts/2026-12-14-zotero-mcp-server-pypi-release-compromise.md)
 - 2026-12-13 [EVE Online ― ログイン基盤の内部認証情報を使われアカウント情報が流出](posts/2026-12-13-eve-online-login-service-internal-credential-account-data.md)
 - 2026-12-13 [Paragon ― タイ野党党首のiPhoneが選挙期間中に繰り返し感染](posts/2026-12-13-paragon-spyware-thai-opposition-leader-iphone.md)
 - 2026-12-13 [ShadowWraith ― 送られたC#をメモリ上でコンパイルして実行するバックドア](posts/2026-12-13-shadowwraith-secret-blizzard-dotnet-in-memory-csharp-backdoor.md)
