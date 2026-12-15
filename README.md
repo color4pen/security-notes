@@ -319,6 +319,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-15 [Mailbird Next ― 公式のインストーラーと更新にマルウェアが混入](posts/2026-12-15-mailbird-next-windows-installer-update-tampered-malware.md)
+- 2026-12-15 [Microsoft 365 ― 他社ドメインを名乗る偽メールがSPF・DMARCを通過](posts/2026-12-15-microsoft-365-softseal-inbound-connector-spoofing.md)
+- 2026-12-15 [Vite開発サーバー ― 脆弱性の悪用でAIコーディングツールの認証情報が狙われる](posts/2026-12-15-vite-cve-2026-140097-sw-rpc-ai-coding-credentials.md)
 - 2026-12-14 [Ledger ― 署名用乱数の偏りで秘密鍵が復元されうる欠陥、資金移動を呼びかけ](posts/2026-12-14-ledger-sdk-nonce-bias-taproot-key-recovery.md)
 - 2026-12-14 [StormBamboo ― ネパール洪水を装うメールでチベット関係者を狙う](posts/2026-12-14-stormbamboo-nepal-flood-phishing-headache-sliver.md)
 - 2026-12-14 [Zotero MCP ― 保守者のアカウントから不正な版がPyPIに公開](posts/2026-12-14-zotero-mcp-server-pypi-release-compromise.md)
