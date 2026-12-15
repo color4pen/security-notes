@@ -506,6 +506,8 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-15 [JetBrains TeamCity ― ビルドエージェントを乗っ取れる欠陥が悪用](posts/2026-12-15-teamcity-cve-2026-136858-agent-takeover-exploited.md)
+- 2026-12-15 [Windows HTTP.sys ― IISの設定ファイルを漏らす欠陥、Etherscanが侵害を公表](posts/2026-12-15-windows-http-sys-iis2bleed-cve-2026-145705-etherscan.md)
 - 2026-12-13 [Cisco Secure Email Gateway ― 細工したメールでroot権限を取られる欠陥が悪用](posts/2026-12-13-cisco-secure-email-gateway-cve-2026-131530-antispam-root-exploited.md)
 - 2026-12-13 [PAN-OS ― SAML認証の署名検証の欠陥が悪用](posts/2026-12-13-pan-os-cve-2026-0342-saml-signature-validation-exploited.md)
 - 2026-12-11 [.NET Framework ― ASP.NETの欠陥が悪用され、JPCERT/CCが注意喚起](posts/2026-12-11-dotnet-framework-nemesiis-cve-2026-142748-iis-exploited.md)
