@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-15 [デンサン ― 不正アクセスでサーバー内の口座情報などが外部に持ち出された](posts/2026-12-15-densan-server-unauthorized-access-data-transmission-account-data.md)
+- 2026-12-15 [お名前.com レンタルサーバー・ConoHa WING ― 不正アクセスで全Webサーバーを停止](posts/2026-12-15-gmo-onamae-rental-server-conoha-wing-unauthorized-access-suspended.md)
+- 2026-12-15 [ひとまいる ― 「カクヤスネットショッピング」への不正アクセスで会員情報が漏えい](posts/2026-12-15-hitomile-kakuyasu-net-shopping-unauthorized-access-member-data.md)
+- 2026-12-15 [Preferred Networks ― 開発者向けシステム経由の不正アクセスでソースコード等が漏えい](posts/2026-12-15-preferred-networks-developer-system-account-source-code-leak.md)
+- 2026-12-15 [ヨドバシカメラ ― 外部サービス連携システムへの不正アクセスでメールアドレスが流出](posts/2026-12-15-yodobashi-external-integration-system-email-addresses-leak.md)
 - 2026-12-14 [ANA ― 不正アクセスの試みを検知し、マイレージ会員サービスと国内貨物を停止](posts/2026-12-14-ana-mileage-club-unauthorized-access-attempt-services-suspended.md)
 - 2026-12-14 [カインズ ― リフォームサイトと会員管理システムに不正アクセス](posts/2026-12-14-cainz-reform-member-system-unauthorized-access.md)
 - 2026-12-14 [勤次郎 ― 運営するクラウドサービスに不正アクセス、サービスを停止](posts/2026-12-14-kinjiro-cloud-services-unauthorized-access-suspended.md)
