@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-16 [日本政策金融公庫 ― 電子契約サービスなど顧客向けシステムに不正ログイン](posts/2026-12-16-jfc-credential-stuffing-e-contract-unauthorized-login.md)
+- 2026-12-16 [コーセー ― 肌カウンセリングへの不正アクセスで肌解析画像などが漏えい](posts/2026-12-16-kose-decorte-online-counseling-skin-images-leak.md)
+- 2026-12-16 [名鉄観光サービス ― 旅行予約のWEBシステムに不正アクセス、予約受付を停止](posts/2026-12-16-meitetsu-kanko-web-reservation-system-unauthorized-access.md)
+- 2026-12-16 [ネットスターズ ― 「StarPay-Biz for Hotel」で取引データが閲覧可能に](posts/2026-12-16-netstars-starpay-biz-for-hotel-access-control-flaw.md)
+- 2026-12-16 [トレンドマイクロ ― NemesIIS悪用でパートナーポータルの情報が漏えい](posts/2026-12-16-trend-micro-partner-portal-nemesiis-data-leak.md)
 - 2026-12-15 [デンサン ― 不正アクセスでサーバー内の口座情報などが外部に持ち出された](posts/2026-12-15-densan-server-unauthorized-access-data-transmission-account-data.md)
 - 2026-12-15 [お名前.com レンタルサーバー・ConoHa WING ― 不正アクセスで全Webサーバーを停止](posts/2026-12-15-gmo-onamae-rental-server-conoha-wing-unauthorized-access-suspended.md)
 - 2026-12-15 [ひとまいる ― 「カクヤスネットショッピング」への不正アクセスで会員情報が漏えい](posts/2026-12-15-hitomile-kakuyasu-net-shopping-unauthorized-access-member-data.md)
