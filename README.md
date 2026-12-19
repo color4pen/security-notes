@@ -329,6 +329,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-19 [Redis ― 開発システム侵害でCI/CD悪用、顧客バックアップが流出](posts/2026-12-19-redis-development-systems-github-actions-backups-exposed.md)
+- 2026-12-19 [SUOMIRAT ― ClickFix経由で配布されるワーム機能付きRust製バックドア](posts/2026-12-19-suomirat-clickfix-kongtuke-rust-backdoor-worm.md)
+- 2026-12-19 [WeChat ― Android版へのゼロクリック攻撃「BADFRIEND」を解析](posts/2026-12-19-wechat-android-candiru-badfriend-zero-click-rce.md)
 - 2026-12-15 [Mailbird Next ― 公式のインストーラーと更新にマルウェアが混入](posts/2026-12-15-mailbird-next-windows-installer-update-tampered-malware.md)
 - 2026-12-15 [Microsoft 365 ― 他社ドメインを名乗る偽メールがSPF・DMARCを通過](posts/2026-12-15-microsoft-365-softseal-inbound-connector-spoofing.md)
 - 2026-12-15 [Vite開発サーバー ― 脆弱性の悪用でAIコーディングツールの認証情報が狙われる](posts/2026-12-15-vite-cve-2026-140097-sw-rpc-ai-coding-credentials.md)
