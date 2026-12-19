@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-19 [コナミスタイル ― 不正アクセスで顧客情報やデジタルコードが流出の可能性](posts/2026-12-19-konami-style-unauthorized-access-customer-data-leak.md)
+- 2026-12-19 [エムスリー ― 海外連結子会社群に不正アクセス、個人情報漏えいとギフト券被害](posts/2026-12-19-m3-overseas-subsidiaries-unauthorized-access-gift-cards.md)
+- 2026-12-19 [厚生労働省 ― 介護関連の8システムを停止、電子請求受付システムに不正アクセス](posts/2026-12-19-mhlw-care-service-systems-unauthorized-access.md)
+- 2026-12-19 [SBIネオバンキングシステム ― 基盤の脆弱性で不正アクセス、全提供先アプリを停止](posts/2026-12-19-sbi-neobanking-system-volt-mx-unauthorized-access.md)
+- 2026-12-19 [セコムトラストシステムズ ― シリアル番号生成の不備で電子証明書を一斉失効](posts/2026-12-19-secom-trust-systems-predictable-serial-numbers-revocation.md)
 - 2026-12-16 [日本政策金融公庫 ― 電子契約サービスなど顧客向けシステムに不正ログイン](posts/2026-12-16-jfc-credential-stuffing-e-contract-unauthorized-login.md)
 - 2026-12-16 [コーセー ― 肌カウンセリングへの不正アクセスで肌解析画像などが漏えい](posts/2026-12-16-kose-decorte-online-counseling-skin-images-leak.md)
 - 2026-12-16 [名鉄観光サービス ― 旅行予約のWEBシステムに不正アクセス、予約受付を停止](posts/2026-12-16-meitetsu-kanko-web-reservation-system-unauthorized-access.md)
