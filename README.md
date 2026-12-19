@@ -519,6 +519,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-19 [Barracuda ESG ― 認証不要のコマンドインジェクションが悪用](posts/2026-12-19-barracuda-esg-cve-2026-151754-command-injection-exploited.md)
+- 2026-12-19 [Cisco ASA・FTD ― VPN Webサーバーの欠陥が悪用、rootでRCE](posts/2026-12-19-cisco-asa-ftd-vpn-cve-2026-131524-rce-exploited.md)
+- 2026-12-19 [Node.js ― JSON.parse()のメモリ破壊でRCEやクラッシュのおそれ](posts/2026-12-19-nodejs-v8-json-parse-cve-2026-143945-memory-corruption.md)
 - 2026-12-15 [JetBrains TeamCity ― ビルドエージェントを乗っ取れる欠陥が悪用](posts/2026-12-15-teamcity-cve-2026-136858-agent-takeover-exploited.md)
 - 2026-12-15 [Windows HTTP.sys ― IISの設定ファイルを漏らす欠陥、Etherscanが侵害を公表](posts/2026-12-15-windows-http-sys-iis2bleed-cve-2026-145705-etherscan.md)
 - 2026-12-13 [Cisco Secure Email Gateway ― 細工したメールでroot権限を取られる欠陥が悪用](posts/2026-12-13-cisco-secure-email-gateway-cve-2026-131530-antispam-root-exploited.md)
