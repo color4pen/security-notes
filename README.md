@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-20 [ベネフィット・ワン ― 管理システムの脆弱性悪用で金券コードなどが流出](posts/2026-12-20-benefit-one-benefit-station-admin-system-voucher-leak.md)
+- 2026-12-20 [カバヤ食品 ― サーバーに不正アクセスで基幹システムとネットワークを遮断](posts/2026-12-20-kabaya-foods-server-unauthorized-access-core-system-shutdown.md)
+- 2026-12-20 [介護労働安定センター ― セミナー申込システム「リザエン」から情報漏えい](posts/2026-12-20-kaigo-center-rizaen-unauthorized-access-applicant-data-leak.md)
+- 2026-12-20 [ノジマ ― 社内データ分析用システムに不正アクセスで会員情報などが漏えい](posts/2026-12-20-nojima-internal-data-analysis-system-unauthorized-access.md)
+- 2026-12-20 [TOPPAN ― ホスティングサービスTOPICAに不正アクセスで全システム緊急停止](posts/2026-12-20-toppan-topica-tmcx-basic-unauthorized-access-suspended.md)
 - 2026-12-19 [コナミスタイル ― 不正アクセスで顧客情報やデジタルコードが流出の可能性](posts/2026-12-19-konami-style-unauthorized-access-customer-data-leak.md)
 - 2026-12-19 [エムスリー ― 海外連結子会社群に不正アクセス、個人情報漏えいとギフト券被害](posts/2026-12-19-m3-overseas-subsidiaries-unauthorized-access-gift-cards.md)
 - 2026-12-19 [厚生労働省 ― 介護関連の8システムを停止、電子請求受付システムに不正アクセス](posts/2026-12-19-mhlw-care-service-systems-unauthorized-access.md)
