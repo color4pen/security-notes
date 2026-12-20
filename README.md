@@ -334,6 +334,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-20 [Acronis cPanelプラグイン ― 権限昇格の脆弱性2件が悪用確認でKEV入り](posts/2026-12-20-acronis-backup-cpanel-whm-lpe-cve-2026-152070-152079-kev.md)
+- 2026-12-20 [GitHub Issues ― CodexやClaude Codeのバグ報告に偽の修正手順でマルウェア配布](posts/2026-12-20-github-issues-codex-claude-code-fake-fix-powershell-malware.md)
+- 2026-12-20 [Meta Muse ― App Storeの偽アプリ5本が2FA後のFacebookセッションを窃取](posts/2026-12-20-meta-muse-fake-ios-apps-app-store-facebook-session-hijack.md)
 - 2026-12-19 [Redis ― 開発システム侵害でCI/CD悪用、顧客バックアップが流出](posts/2026-12-19-redis-development-systems-github-actions-backups-exposed.md)
 - 2026-12-19 [SUOMIRAT ― ClickFix経由で配布されるワーム機能付きRust製バックドア](posts/2026-12-19-suomirat-clickfix-kongtuke-rust-backdoor-worm.md)
 - 2026-12-19 [WeChat ― Android版へのゼロクリック攻撃「BADFRIEND」を解析](posts/2026-12-19-wechat-android-candiru-badfriend-zero-click-rce.md)
