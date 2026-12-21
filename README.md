@@ -535,6 +535,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-21 [Keycloak ― 外部IdP連携の認証回避で管理者権限乗っ取りのおそれ](posts/2026-12-21-keycloak-cve-2026-127227-identity-brokering-auth-bypass.md)
+- 2026-12-21 [Mitel MiCollab ― 複数の脆弱性が悪用されCISA KEVへ追加](posts/2026-12-21-mitel-micollab-misa-2026-0015-8-cves-kev-exploited.md)
+- 2026-12-21 [PHP ― レガシー文字コードでのシェルエスケープ回避などでIPAが注意喚起](posts/2026-12-21-php-december-2026-shell-escape-command-injection-ipa.md)
 - 2026-12-19 [Barracuda ESG ― 認証不要のコマンドインジェクションが悪用](posts/2026-12-19-barracuda-esg-cve-2026-151754-command-injection-exploited.md)
 - 2026-12-19 [Cisco ASA・FTD ― VPN Webサーバーの欠陥が悪用、rootでRCE](posts/2026-12-19-cisco-asa-ftd-vpn-cve-2026-131524-rce-exploited.md)
 - 2026-12-19 [Node.js ― JSON.parse()のメモリ破壊でRCEやクラッシュのおそれ](posts/2026-12-19-nodejs-v8-json-parse-cve-2026-143945-memory-corruption.md)
