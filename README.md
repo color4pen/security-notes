@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-21 [プレミアムバンダイ ― 委託先イベント管理サービスから会員情報が漏えい](posts/2026-12-21-bandai-spirits-premium-bandai-event-pickup-leak.md)
+- 2026-12-21 [ファミマネットワークプリント ― アプリへの不正アクセスで印刷情報漏えいのおそれ](posts/2026-12-21-familymart-network-print-app-unauthorized-access.md)
+- 2026-12-21 [ジモティー ― 本人確認機能と検索条件保存機能の不備で個人情報漏えい](posts/2026-12-21-jimoty-identity-verification-and-saved-search-leak.md)
+- 2026-12-21 [NEDO ― 情報システムへの不正アクセスで個人情報が漏えい](posts/2026-12-21-nedo-information-system-unauthorized-access-leak.md)
+- 2026-12-21 [マイナポイント事業ポータル ― 権限設定不備で管理者権限を取得され情報漏えい](posts/2026-12-21-payments-japan-mynapoint-portal-unauthorized-access.md)
 - 2026-12-20 [ベネフィット・ワン ― 管理システムの脆弱性悪用で金券コードなどが流出](posts/2026-12-20-benefit-one-benefit-station-admin-system-voucher-leak.md)
 - 2026-12-20 [カバヤ食品 ― サーバーに不正アクセスで基幹システムとネットワークを遮断](posts/2026-12-20-kabaya-foods-server-unauthorized-access-core-system-shutdown.md)
 - 2026-12-20 [介護労働安定センター ― セミナー申込システム「リザエン」から情報漏えい](posts/2026-12-20-kaigo-center-rizaen-unauthorized-access-applicant-data-leak.md)
