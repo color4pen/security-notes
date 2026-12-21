@@ -339,6 +339,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-21 [Quest Diagnostics ― 検査管理システムへの不正アクセスで患者情報漏えい](posts/2026-12-21-quest-diagnostics-quanum-lsm-unauthorized-access-patient-data-leak.md)
+- 2026-12-21 [ServiceNow AI Platform ― 認証不要のサンドボックス回避RCEを悪用確認](posts/2026-12-21-servicenow-ai-platform-cve-2026-138442-sandbox-escape-rce.md)
+- 2026-12-21 [SonicWall SMA 1000 ― 管理REST APIに認証回避、悪用試行の疑い](posts/2026-12-21-sonicwall-sma1000-cve-2026-152654-management-api-auth-bypass.md)
 - 2026-12-20 [Acronis cPanelプラグイン ― 権限昇格の脆弱性2件が悪用確認でKEV入り](posts/2026-12-20-acronis-backup-cpanel-whm-lpe-cve-2026-152070-152079-kev.md)
 - 2026-12-20 [GitHub Issues ― CodexやClaude Codeのバグ報告に偽の修正手順でマルウェア配布](posts/2026-12-20-github-issues-codex-claude-code-fake-fix-powershell-malware.md)
 - 2026-12-20 [Meta Muse ― App Storeの偽アプリ5本が2FA後のFacebookセッションを窃取](posts/2026-12-20-meta-muse-fake-ios-apps-app-store-facebook-session-hijack.md)
