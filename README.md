@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-22 [フォーイット「afb」 ― 脆弱性悪用でDB不正アクセス、口座情報等漏えいのおそれ](posts/2026-12-22-forit-afb-vulnerability-database-unauthorized-access.md)
+- 2026-12-22 [JETRO ― お客様情報登録・変更ページに不正アクセス、個人情報が不正閲覧](posts/2026-12-22-jetro-customer-info-page-unauthorized-access.md)
+- 2026-12-22 [新潟県「ハートマッチにいがた」 ― 不正アクセスで会員や関係者の情報が漏えい](posts/2026-12-22-niigata-heartmatch-unauthorized-access-leak.md)
+- 2026-12-22 [東建コーポレーション ― ランサムウェア被害で基幹系停止、決算発表を延期](posts/2026-12-22-token-corporation-ransomware-earnings-delay.md)
+- 2026-12-22 [トレンドマイクロ ― NemesIIS悪用でパートナーポータル情報が漏えい](posts/2026-12-22-trendmicro-partner-portal-nemesiis-leak.md)
 - 2026-12-21 [プレミアムバンダイ ― 委託先イベント管理サービスから会員情報が漏えい](posts/2026-12-21-bandai-spirits-premium-bandai-event-pickup-leak.md)
 - 2026-12-21 [ファミマネットワークプリント ― アプリへの不正アクセスで印刷情報漏えいのおそれ](posts/2026-12-21-familymart-network-print-app-unauthorized-access.md)
 - 2026-12-21 [ジモティー ― 本人確認機能と検索条件保存機能の不備で個人情報漏えい](posts/2026-12-21-jimoty-identity-verification-and-saved-search-leak.md)
