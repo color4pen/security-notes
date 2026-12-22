@@ -344,6 +344,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-22 [Apple iOS／iPadOS ― MobileBackupにゼロデイ脆弱性、標的型攻撃で悪用の疑い](posts/2026-12-22-apple-ios-mobilebackup-cve-2026-145459-zero-day.md)
+- 2026-12-22 [Click（旧ClickDimensions） ― 顧客アプリシークレット悪用を受け基盤を停止](posts/2026-12-22-clickdimensions-app-secrets-abuse-platform-offline.md)
+- 2026-12-22 [Ivanti クラウドITSM ― 連携用認証情報が侵害されMicrosoft 365へ不正アクセス](posts/2026-12-22-ivanti-cloud-itsm-credentials-storm-3429-microsoft-365.md)
 - 2026-12-21 [Quest Diagnostics ― 検査管理システムへの不正アクセスで患者情報漏えい](posts/2026-12-21-quest-diagnostics-quanum-lsm-unauthorized-access-patient-data-leak.md)
 - 2026-12-21 [ServiceNow AI Platform ― 認証不要のサンドボックス回避RCEを悪用確認](posts/2026-12-21-servicenow-ai-platform-cve-2026-138442-sandbox-escape-rce.md)
 - 2026-12-21 [SonicWall SMA 1000 ― 管理REST APIに認証回避、悪用試行の疑い](posts/2026-12-21-sonicwall-sma1000-cve-2026-152654-management-api-auth-bypass.md)
