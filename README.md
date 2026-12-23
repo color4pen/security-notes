@@ -551,6 +551,8 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-23 [EC-CUBE 3系 ― 署名鍵の既定値により認証不要で管理画面が操作可能](posts/2026-12-23-ec-cube-3-cve-2026-154041-uri-signer-auth-bypass.md)
+- 2026-12-23 [Movable Type ― 認証不要RCEや悪用確認済みの情報漏えいなど複数脆弱性](posts/2026-12-23-movable-type-cve-2026-139968-144980-rce-exploited.md)
 - 2026-12-21 [Keycloak ― 外部IdP連携の認証回避で管理者権限乗っ取りのおそれ](posts/2026-12-21-keycloak-cve-2026-127227-identity-brokering-auth-bypass.md)
 - 2026-12-21 [Mitel MiCollab ― 複数の脆弱性が悪用されCISA KEVへ追加](posts/2026-12-21-mitel-micollab-misa-2026-0015-8-cves-kev-exploited.md)
 - 2026-12-21 [PHP ― レガシー文字コードでのシェルエスケープ回避などでIPAが注意喚起](posts/2026-12-21-php-december-2026-shell-escape-command-injection-ipa.md)
