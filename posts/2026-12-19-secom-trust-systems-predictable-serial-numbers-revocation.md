@@ -1,7 +1,7 @@
 ---
 title: "セコムトラストシステムズ ― シリアル番号生成の不備で電子証明書を一斉失効"
 date: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-23
 region: domestic
 status: ongoing
 issue: 295
@@ -28,6 +28,8 @@ description: "セコムトラストシステムズが運用する認証局で、
 - 【2026-12-20追記】セコムトラストシステムズは12月19日、Mozilla Bugzilla #2104473に状況報告（Comment 7）を投稿した。12月18日の報告で示したとおり12月19日に対象証明書の一斉失効を実施し、12月19日18時00分（JST、09:00 UTC）に完了したとしている（[Mozilla Bugzilla #2104473 Comment 7](https://bugzilla.mozilla.org/show_bug.cgi?id=2104473)）。
 - 【2026-12-20追記】同じ報告による12月19日21時56分（JST、12:56 UTC）時点の状況は、有効期間内の対象証明書計155,258件（TLSサーバー証明書152,917件、S/MIME証明書2,341件）のうち、失効済み95,277件（TLS 92,950件、S/MIME 2,327件）、未失効（一斉失効から除外）15,110件（TLS 15,110件、S/MIME 0件）、期限切れ44,871件（TLS 44,857件、S/MIME 14件）。対象のS/MIME証明書の失効はすべて完了した。除外されたTLSサーバー証明書15,110件は、12月18日の報告で示した基準により一斉失効から外したもので、2026年12月26日までの失効に向けて作業を続け、残る失効がすべて終わるまで少なくとも7日ごとに状況報告を投稿するとしている（同）。
 - 【2026-12-20追記】JPRSも12月19日の更新で、12月19日に失効を予定していた証明書（ACME対応版のすべての失効対象証明書と、従来版のうち新しい証明書の発行が完了している証明書）の失効が完了したと追記した。12月22日・26日の段階的な失効予定に変更はない（[JPRS（12/19更新）](https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html)）。
+- 【2026-12-23追記】JPRSは12月22日の更新で、12月22日に予定していた証明書の失効を完了し、これによりJPRSサーバー証明書発行サービスにおける本インシデント該当証明書の失効がすべて完了したと公表した。12月26日に失効を実施する証明書はないとしている（[JPRS（12/22更新）](https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html)）。
+- 【2026-12-23追記】NII UPKIは12月21日、証明書の失効実施結果と、延期した証明書の失効日（12月26日）について公表した（[NII UPKI（12/21）](https://certs.nii.ac.jp/news/20261221)）。
 
 ### わかっていないこと
 
@@ -84,3 +86,4 @@ description: "セコムトラストシステムズが運用する認証局で、
 - [Mozilla Bugzilla #2096366: SECOM: Predictable subscriber certificate serial numbers due to time-dependent seeding of SHA1PRNG](https://bugzilla.mozilla.org/show_bug.cgi?id=2096366)
 - [Mozilla Bugzilla #2104473: SECOM: Delayed revocation of TLS and S/MIME subscriber certificates with predictable serial numbers](https://bugzilla.mozilla.org/show_bug.cgi?id=2104473)
 - [セコムトラストシステムズ 会社概要](https://www.secomtrust.net/company/)
+- [NII UPKI「【重要】証明書の失効の実施結果と、延期した証明書の失効日（12月26日）について」（2026-12-21）](https://certs.nii.ac.jp/news/20261221)
