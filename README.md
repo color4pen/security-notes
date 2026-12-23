@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-23 [majica ― サーバーへの不正アクセスで問い合わせ記録などが漏えい](posts/2026-12-23-majica-server-unauthorized-access-inquiry-records-leak.md)
+- 2026-12-23 [マイナポータル ― 不正アクセス検知で自治体への電子申請などを停止](posts/2026-12-23-mynaportal-unauthorized-access-services-suspended.md)
+- 2026-12-23 [NHK ONE ― 不正アクセスでパスワードが再設定され個人情報が漏えい](posts/2026-12-23-nhk-one-account-password-reset-unauthorized-access.md)
+- 2026-12-23 [三井住友信託銀行 ― ライフガイドへの不正アクセスで顧客情報漏えいの可能性](posts/2026-12-23-smtb-lifeguide-unauthorized-access-dc-customer-data-leak.md)
+- 2026-12-23 [トーハン「e-hon」 ― 不正アクセスで会員情報が漏えいした可能性](posts/2026-12-23-tohan-ehon-unauthorized-access-member-data-leak.md)
 - 2026-12-22 [フォーイット「afb」 ― 脆弱性悪用でDB不正アクセス、口座情報等漏えいのおそれ](posts/2026-12-22-forit-afb-vulnerability-database-unauthorized-access.md)
 - 2026-12-22 [JETRO ― お客様情報登録・変更ページに不正アクセス、個人情報が不正閲覧](posts/2026-12-22-jetro-customer-info-page-unauthorized-access.md)
 - 2026-12-22 [新潟県「ハートマッチにいがた」 ― 不正アクセスで会員や関係者の情報が漏えい](posts/2026-12-22-niigata-heartmatch-unauthorized-access-leak.md)
