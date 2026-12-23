@@ -349,6 +349,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-23 [Demon Cookies ― MFAを回避するMicrosoft 365向けAitMフィッシングキットを確認](posts/2026-12-23-demon-cookies-microsoft-365-aitm-phishing-kit.md)
+- 2026-12-23 [Dicker Data ― Microsoft CSP管理環境への侵入で顧客テナントに不正アクセス](posts/2026-12-23-dicker-data-microsoft-csp-tap-mfa-bypass-breach.md)
+- 2026-12-23 [Vercel skills.sh ― 悪意あるAIスキルがランキング上位を占めマルウェア配布](posts/2026-12-23-vercel-skills-sh-leaderboardcoup-malicious-ai-skills.md)
 - 2026-12-22 [Apple iOS／iPadOS ― MobileBackupにゼロデイ脆弱性、標的型攻撃で悪用の疑い](posts/2026-12-22-apple-ios-mobilebackup-cve-2026-145459-zero-day.md)
 - 2026-12-22 [Click（旧ClickDimensions） ― 顧客アプリシークレット悪用を受け基盤を停止](posts/2026-12-22-clickdimensions-app-secrets-abuse-platform-offline.md)
 - 2026-12-22 [Ivanti クラウドITSM ― 連携用認証情報が侵害されMicrosoft 365へ不正アクセス](posts/2026-12-22-ivanti-cloud-itsm-credentials-storm-3429-microsoft-365.md)
