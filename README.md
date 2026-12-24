@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-24 [Aoba-BBT ― クラウド環境への不正アクセスで顧客・従業員情報が流出](posts/2026-12-24-aoba-bbt-cloud-unauthorized-access-aircampus-leak.md)
+- 2026-12-24 [りそな銀行「りそな振込承認サービス」 ― 不正アクセスで情報流出のおそれ](posts/2026-12-24-resona-bank-transfer-approval-service-unauthorized-access.md)
+- 2026-12-24 [昭和女子大学 ― 情報システム基盤がランサムウェア被害](posts/2026-12-24-showa-womens-university-ransomware-system-outage.md)
+- 2026-12-24 [総務省「e-Micro」 ― 不正アクセスでアカウント情報などが漏えい](posts/2026-12-24-soumu-e-micro-auth-vuln-unauthorized-access-leak.md)
+- 2026-12-24 [ユナイテッドアローズ ― EC管理・分析システム侵害で個人情報流出](posts/2026-12-24-united-arrows-ec-systems-unauthorized-access-leak.md)
 - 2026-12-23 [majica ― サーバーへの不正アクセスで問い合わせ記録などが漏えい](posts/2026-12-23-majica-server-unauthorized-access-inquiry-records-leak.md)
 - 2026-12-23 [マイナポータル ― 不正アクセス検知で自治体への電子申請などを停止](posts/2026-12-23-mynaportal-unauthorized-access-services-suspended.md)
 - 2026-12-23 [NHK ONE ― 不正アクセスでパスワードが再設定され個人情報が漏えい](posts/2026-12-23-nhk-one-account-password-reset-unauthorized-access.md)
