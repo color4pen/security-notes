@@ -354,6 +354,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-24 [ゲーム・ソフト配布サイト ― AIエージェントによる侵入で配布物が差し替えられた](posts/2026-12-24-ai-agent-pentestcode-download-sites-malware-substitution.md)
+- 2026-12-24 [QuickFetch ― 外部ベンダーのスクリプト改ざんで大手サイトにカードスキマー](posts/2026-12-24-quickfetch-third-party-script-skimmer-digicert-barnes-noble.md)
+- 2026-12-24 [ScyllaDB ― Scylla Cloudへの侵入で顧客クラスターのデータが読まれた](posts/2026-12-24-scylladb-scylla-cloud-build-monitor-ssrf-jenkins-credentials.md)
 - 2026-12-23 [Demon Cookies ― MFAを回避するMicrosoft 365向けAitMフィッシングキットを確認](posts/2026-12-23-demon-cookies-microsoft-365-aitm-phishing-kit.md)
 - 2026-12-23 [Dicker Data ― Microsoft CSP管理環境への侵入で顧客テナントに不正アクセス](posts/2026-12-23-dicker-data-microsoft-csp-tap-mfa-bypass-breach.md)
 - 2026-12-23 [Vercel skills.sh ― 悪意あるAIスキルがランキング上位を占めマルウェア配布](posts/2026-12-23-vercel-skills-sh-leaderboardcoup-malicious-ai-skills.md)
