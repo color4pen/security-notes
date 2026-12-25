@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-25 [ANA X「ANAトラベラーズ海外ツアー」 ― 不正アクセスで予約情報が漏えい](posts/2026-12-25-ana-x-overseas-tour-system-unauthorized-access-leak.md)
+- 2026-12-25 [大丸松坂屋百貨店「大丸松坂屋ID」 ― 不正アクセスで顧客情報閲覧のおそれ](posts/2026-12-25-daimaru-matsuzakaya-id-connaissligne-unauthorized-access.md)
+- 2026-12-25 [ドスパラ（サードウェーブ） ― 不正アクセスで顧客情報漏えいの可能性](posts/2026-12-25-dospara-thirdwave-system-unauthorized-access-leak.md)
+- 2026-12-25 [FIXER ― cloud.config運用ツールとGaiXerに不正アクセス](posts/2026-12-25-fixer-cloud-config-gaixer-unauthorized-access.md)
+- 2026-12-25 [公益財団法人JKA ― 車両情報システムへの不正アクセスで全競輪開催を順延](posts/2026-12-25-jka-keirin-2022vis-unauthorized-access-races-postponed.md)
 - 2026-12-24 [Aoba-BBT ― クラウド環境への不正アクセスで顧客・従業員情報が流出](posts/2026-12-24-aoba-bbt-cloud-unauthorized-access-aircampus-leak.md)
 - 2026-12-24 [りそな銀行「りそな振込承認サービス」 ― 不正アクセスで情報流出のおそれ](posts/2026-12-24-resona-bank-transfer-approval-service-unauthorized-access.md)
 - 2026-12-24 [昭和女子大学 ― 情報システム基盤がランサムウェア被害](posts/2026-12-24-showa-womens-university-ransomware-system-outage.md)
