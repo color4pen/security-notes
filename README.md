@@ -567,6 +567,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-25 [Argo CD ― repo-serverで任意コマンド実行が可能な複数の脆弱性](posts/2026-12-25-argo-cd-cve-2026-159562-159564-repo-server-rce.md)
+- 2026-12-25 [Android版JPKI利用者ソフト ― ブラウザ連携の制限不備で機微情報取得の恐れ](posts/2026-12-25-jpki-android-app-cve-2026-157056-browser-integration.md)
+- 2026-12-25 [Quantum CatDV Server ― 管理者作成とSQLiの2脆弱性が悪用されKEV追加](posts/2026-12-25-quantum-catdv-server-cve-2026-156441-156442-kev-exploited.md)
 - 2026-12-23 [EC-CUBE 3系 ― 署名鍵の既定値により認証不要で管理画面が操作可能](posts/2026-12-23-ec-cube-3-cve-2026-154041-uri-signer-auth-bypass.md)
 - 2026-12-23 [Movable Type ― 認証不要RCEや悪用確認済みの情報漏えいなど複数脆弱性](posts/2026-12-23-movable-type-cve-2026-139968-144980-rce-exploited.md)
 - 2026-12-21 [Keycloak ― 外部IdP連携の認証回避で管理者権限乗っ取りのおそれ](posts/2026-12-21-keycloak-cve-2026-127227-identity-brokering-auth-bypass.md)
