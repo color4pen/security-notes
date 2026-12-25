@@ -359,6 +359,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-25 [Debian Anacron ― バックドアを発見、特定ハッシュのファイルをroot実行](posts/2026-12-25-debian-anacron-backdoor-cve-2026-159651-root-execution.md)
+- 2026-12-25 [Trellix HX ― ゼロデイ脆弱性の悪用を確認、認証不要でコマンド実行のおそれ](posts/2026-12-25-trellix-hx-appliance-zero-day-ssrf-rce-auth-bypass.md)
+- 2026-12-25 [Windows SMB ― AES-GMAC署名のノンス再利用で署名偽造のおそれ（未修正）](posts/2026-12-25-windows-smb-aes-gmac-nonce-reuse-cve-2026-126983.md)
 - 2026-12-24 [ゲーム・ソフト配布サイト ― AIエージェントによる侵入で配布物が差し替えられた](posts/2026-12-24-ai-agent-pentestcode-download-sites-malware-substitution.md)
 - 2026-12-24 [QuickFetch ― 外部ベンダーのスクリプト改ざんで大手サイトにカードスキマー](posts/2026-12-24-quickfetch-third-party-script-skimmer-digicert-barnes-noble.md)
 - 2026-12-24 [ScyllaDB ― Scylla Cloudへの侵入で顧客クラスターのデータが読まれた](posts/2026-12-24-scylladb-scylla-cloud-build-monitor-ssrf-jenkins-credentials.md)
