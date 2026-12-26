@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-26 [フジッコ ― 通信販売サイトへの不正アクセスで顧客情報が漏えい](posts/2026-12-26-fujicco-mail-order-site-unauthorized-access-leak.md)
+- 2026-12-26 [藤田医科大学 ― 複数の情報システムへの不正アクセスで個人情報が漏えい](posts/2026-12-26-fujita-health-university-multiple-systems-unauthorized-access-leak.md)
+- 2026-12-26 [日本ゴルフ協会 ― ホームページのサーバへの不正アクセスで選手情報が流出](posts/2026-12-26-jga-homepage-server-unauthorized-access-player-data-leak.md)
+- 2026-12-26 [ゆうちょ銀行「ゆうちょの国際送金」 ― 不正アクセスで顧客情報が漏えい](posts/2026-12-26-yucho-bank-international-remittance-unauthorized-access-leak.md)
+- 2026-12-26 [チューリッヒ生命 ― 顧客・代理店向けサイトへの不正アクセスで個人情報が漏えい](posts/2026-12-26-zurich-life-mypage-znavi-unauthorized-access-leak.md)
 - 2026-12-25 [ANA X「ANAトラベラーズ海外ツアー」 ― 不正アクセスで予約情報が漏えい](posts/2026-12-25-ana-x-overseas-tour-system-unauthorized-access-leak.md)
 - 2026-12-25 [大丸松坂屋百貨店「大丸松坂屋ID」 ― 不正アクセスで顧客情報閲覧のおそれ](posts/2026-12-25-daimaru-matsuzakaya-id-connaissligne-unauthorized-access.md)
 - 2026-12-25 [ドスパラ（サードウェーブ） ― 不正アクセスで顧客情報漏えいの可能性](posts/2026-12-25-dospara-thirdwave-system-unauthorized-access-leak.md)
