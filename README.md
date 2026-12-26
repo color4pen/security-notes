@@ -364,6 +364,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-26 [Eclipse Adoptium ― ボットアカウント侵害でCIの秘密情報が漏えい](posts/2026-12-26-adoptium-ci-bot-accounts-secrets-leaked-marketplace-listing.md)
+- 2026-12-26 [W3C ― HTMLバリデータの脆弱性を突かれ内部システムに侵入された](posts/2026-12-26-w3c-nu-html-checker-rce-internal-intrusion.md)
+- 2026-12-26 [WordPress ― 大学のファイアウォールからファイルアップロードの脆弱性を悪用](posts/2026-12-26-wordpress-university-firewall-file-upload-plugin-exploitation.md)
 - 2026-12-25 [Debian Anacron ― バックドアを発見、特定ハッシュのファイルをroot実行](posts/2026-12-25-debian-anacron-backdoor-cve-2026-159651-root-execution.md)
 - 2026-12-25 [Trellix HX ― ゼロデイ脆弱性の悪用を確認、認証不要でコマンド実行のおそれ](posts/2026-12-25-trellix-hx-appliance-zero-day-ssrf-rce-auth-bypass.md)
 - 2026-12-25 [Windows SMB ― AES-GMAC署名のノンス再利用で署名偽造のおそれ（未修正）](posts/2026-12-25-windows-smb-aes-gmac-nonce-reuse-cve-2026-126983.md)
