@@ -583,6 +583,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-27 [Adminer ― ログイン画面から認証前にコードを実行できる欠陥を修正](posts/2026-12-27-adminer-ghsa-ppcf-545x-q33p-preauth-rce.md)
+- 2026-12-27 [NEC UNIVERGE SV9100 UC Suite ― 認証なしで情報取得やプログラム実行が可能に](posts/2026-12-27-nec-univerge-sv9100-uc-suite-cve-2026-113346-unauthenticated-access.md)
+- 2026-12-27 [PaperCut NG/MF ― インターネット公開サーバーへの悪用を開発元が公表](posts/2026-12-27-papercut-ng-mf-internet-facing-exploitation-unpatched.md)
 - 2026-12-25 [Argo CD ― repo-serverで任意コマンド実行が可能な複数の脆弱性](posts/2026-12-25-argo-cd-cve-2026-159562-159564-repo-server-rce.md)
 - 2026-12-25 [Android版JPKI利用者ソフト ― ブラウザ連携の制限不備で機微情報取得の恐れ](posts/2026-12-25-jpki-android-app-cve-2026-157056-browser-integration.md)
 - 2026-12-25 [Quantum CatDV Server ― 管理者作成とSQLiの2脆弱性が悪用されKEV追加](posts/2026-12-25-quantum-catdv-server-cve-2026-156441-156442-kev-exploited.md)
