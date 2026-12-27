@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-27 [B.LEAGUE ― 申請関連業務システムへの不正アクセスで業務データが流出](posts/2026-12-27-bleague-application-system-unauthorized-access-data-leak.md)
+- 2026-12-27 [イケア・ジャパン ― 商品レビューの委託先への不正アクセスで顧客情報漏えいのおそれ](posts/2026-12-27-ikea-japan-review-vendor-unauthorized-access-leak.md)
+- 2026-12-27 [住友生命 ― Vitalityコイン専用サイトへの不正アクセスでコインが不正交換](posts/2026-12-27-sumitomo-life-vitality-coin-site-unauthorized-exchange.md)
+- 2026-12-27 [東京ガスファシリティサービス ― 利用するクラウドがランサムウェア被害](posts/2026-12-27-tokyo-gas-facility-service-mit-cloud-ransomware.md)
+- 2026-12-27 [USAEL「TRIPHOO」 ― 予約・販売システムへの不正アクセスで個人情報漏えいのおそれ](posts/2026-12-27-usael-triphoo-unauthorized-access-leak.md)
 - 2026-12-26 [フジッコ ― 通信販売サイトへの不正アクセスで顧客情報が漏えい](posts/2026-12-26-fujicco-mail-order-site-unauthorized-access-leak.md)
 - 2026-12-26 [藤田医科大学 ― 複数の情報システムへの不正アクセスで個人情報が漏えい](posts/2026-12-26-fujita-health-university-multiple-systems-unauthorized-access-leak.md)
 - 2026-12-26 [日本ゴルフ協会 ― ホームページのサーバへの不正アクセスで選手情報が流出](posts/2026-12-26-jga-homepage-server-unauthorized-access-player-data-leak.md)
