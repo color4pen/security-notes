@@ -369,6 +369,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-27 [Lazarus ― 書き換えたバックドアBLINDINGCANを日本の端末で確認](posts/2026-12-27-lazarus-rewritten-blindingcan-japan-sideloading-browser-keys.md)
+- 2026-12-27 [MOTT.ADB ― 公開されたADBを悪用するAndroidボットネットを確認](posts/2026-12-27-mott-adb-botnet-exposed-adb-android-tv-boxes.md)
+- 2026-12-27 [Open Mercato ― メンテナーアカウントの悪用でCIの秘密情報が漏えい](posts/2026-12-27-open-mercato-maintainer-account-ci-secrets-printed-logs.md)
 - 2026-12-26 [Eclipse Adoptium ― ボットアカウント侵害でCIの秘密情報が漏えい](posts/2026-12-26-adoptium-ci-bot-accounts-secrets-leaked-marketplace-listing.md)
 - 2026-12-26 [W3C ― HTMLバリデータの脆弱性を突かれ内部システムに侵入された](posts/2026-12-26-w3c-nu-html-checker-rce-internal-intrusion.md)
 - 2026-12-26 [WordPress ― 大学のファイアウォールからファイルアップロードの脆弱性を悪用](posts/2026-12-26-wordpress-university-firewall-file-upload-plugin-exploitation.md)
