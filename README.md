@@ -11,6 +11,10 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-28 [クレディセゾン ― 内部向け監視システムへの不正アクセスで個人情報漏えいのおそれ](posts/2026-12-28-credit-saison-monitoring-system-unauthorized-access-leak.md)
+- 2026-12-28 [浜学園 ― 会員サイト「マイページ」への不正アクセスで個人情報が漏えい](posts/2026-12-28-hamagakuen-mypage-unauthorized-access-leak.md)
+- 2026-12-28 [MBS ― 番組宣伝システムへの不正アクセスで関係者情報漏えいの可能性](posts/2026-12-28-mbs-program-promotion-system-yon-channel-unauthorized-access.md)
+- 2026-12-28 [NHK学園 ― 高校のレポート管理システムへの不正アクセスで個人情報漏えいの可能性](posts/2026-12-28-nhk-gakuen-report-system-unauthorized-access-leak.md)
 - 2026-12-27 [B.LEAGUE ― 申請関連業務システムへの不正アクセスで業務データが流出](posts/2026-12-27-bleague-application-system-unauthorized-access-data-leak.md)
 - 2026-12-27 [イケア・ジャパン ― 商品レビューの委託先への不正アクセスで顧客情報漏えいのおそれ](posts/2026-12-27-ikea-japan-review-vendor-unauthorized-access-leak.md)
 - 2026-12-27 [住友生命 ― Vitalityコイン専用サイトへの不正アクセスでコインが不正交換](posts/2026-12-27-sumitomo-life-vitality-coin-site-unauthorized-exchange.md)
