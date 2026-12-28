@@ -373,6 +373,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-28 [Blackboard LMS ― SSOの設定不備により一部の顧客環境へ不正アクセス](posts/2026-12-28-blackboard-lms-sso-configuration-unauthorized-access.md)
+- 2026-12-28 [Vim ― テキストファイルを開くだけでコマンドが実行される脆弱性を修正](posts/2026-12-28-vim-modeline-keycode-command-execution-cve-2026-160591.md)
+- 2026-12-28 [ZeroTier ― ゼロデイ脆弱性による不正アクセスを公表](posts/2026-12-28-zerotier-legacy-central-zero-day-controller-keys.md)
 - 2026-12-27 [Lazarus ― 書き換えたバックドアBLINDINGCANを日本の端末で確認](posts/2026-12-27-lazarus-rewritten-blindingcan-japan-sideloading-browser-keys.md)
 - 2026-12-27 [MOTT.ADB ― 公開されたADBを悪用するAndroidボットネットを確認](posts/2026-12-27-mott-adb-botnet-exposed-adb-android-tv-boxes.md)
 - 2026-12-27 [Open Mercato ― メンテナーアカウントの悪用でCIの秘密情報が漏えい](posts/2026-12-27-open-mercato-maintainer-account-ci-secrets-printed-logs.md)
