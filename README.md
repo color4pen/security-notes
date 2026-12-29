@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-29 [コープさっぽろ ― 不正アクセスで給食利用者などの情報流出のおそれ](posts/2026-12-29-coop-sapporo-school-lunch-unauthorized-access-leak.md)
+- 2026-12-29 [海洋研究開発機構 ― 研究船などのサーバーへの不正アクセスで情報漏えい](posts/2026-12-29-jamstec-research-vessels-servers-data-leak.md)
+- 2026-12-29 [LINEヤフー ― LINE MUSICへの不正ログインでユーザー情報が閲覧](posts/2026-12-29-line-music-web-unauthorized-login.md)
+- 2026-12-29 [ミンカブ・ジ・インフォノイド ― 法人向け金融情報サービスに新たな不正アクセス](posts/2026-12-29-minkabu-corporate-financial-information-credentials-leak.md)
+- 2026-12-29 [天地人 ― 不正アクセスで自治体から預かった情報が漏えいのおそれ](posts/2026-12-29-tenchijin-water-leak-cloud-storage-unauthorized-access.md)
 - 2026-12-28 [クレディセゾン ― 内部向け監視システムへの不正アクセスで個人情報漏えいのおそれ](posts/2026-12-28-credit-saison-monitoring-system-unauthorized-access-leak.md)
 - 2026-12-28 [浜学園 ― 会員サイト「マイページ」への不正アクセスで個人情報が漏えい](posts/2026-12-28-hamagakuen-mypage-unauthorized-access-leak.md)
 - 2026-12-28 [MBS ― 番組宣伝システムへの不正アクセスで関係者情報漏えいの可能性](posts/2026-12-28-mbs-program-promotion-system-yon-channel-unauthorized-access.md)
