@@ -3,7 +3,7 @@ title: "LINEヤフー ― LINE MUSICへの不正ログインでユーザー情�
 date: 2026-12-29
 updated: 2026-12-29
 region: domestic
-status: ongoing
+status: concluded
 issue: 343
 tags: [LINEヤフー, LINE MUSIC, LINE, 不正アクセス, アカウント乗っ取り, 個人情報漏えい, 認証情報, パスワード]
 description: "LINEヤフーは2026年12月28日、第三者が外部サービスなどから入手したとみられるメールアドレスとパスワードを使い、12月13〜14日にLINE MUSICウェブ版へ不正ログインを行ったと発表した。影響を受けたユーザーは日本で約1,200人、国外で約14,000人で、LINEのトークなど他の機能・サービスへの影響はないとしている。"
@@ -18,6 +18,10 @@ description: "LINEヤフーは2026年12月28日、第三者が外部サービス
 - LINEヤフーは2026年12月28日、2026年12月13〜14日にLINE MUSICウェブ版への不正ログインがあり、一部ユーザーの情報が第三者に閲覧されたと発表した（[LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/)）。
 - 第三者が外部サービスなどからメールアドレスとパスワードの組み合わせを入手して行ったものとみられる。LINEのシステムからこれらの情報が入手された事実は確認されていない（[LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/)）。
 - 影響を受けたユーザーは日本で約1,200人、国外で約14,000人。同社は12月14日、LINE MUSICのWebログインに2要素認証を一律に適用した（[LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/)）。
+
+### わかったこと
+
+- 【2026-12-29追記】原因（外部サービスなどから入手されたとみられるメールアドレスとパスワードによる不正ログイン）と件数（日本で約1,200人、国外で約14,000人）が公式に公表されているため、追跡を終了。未判明の点は「わかっていないこと」のとおり（[LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/)）。
 
 ### わかっていないこと
 
@@ -49,6 +53,7 @@ description: "LINEヤフーは2026年12月28日、第三者が外部サービス
 | 2026-12-14 | LINEヤフーが、ユーザーがオフにしていた場合でもLINE MUSICアカウントに「Webログインの2要素認証」を適用 | [LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/) |
 | 2026-12-15以降 | 対象ユーザーへ個別に知らせ、影響に応じてパスワード変更などを案内 | [LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/) |
 | 2026-12-28 | LINEヤフーが公表 | [LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/) |
+| 2026-12-29 | 原因と件数が公式に公表されているため、追跡を終了（【2026-12-29追記】） | [LINEヤフー](https://www.lycorp.co.jp/ja/privacy-security/announcement/021110/) |
 
 ## 発表内容の整理（被害の範囲、対象サービス、利用者への案内）
 
