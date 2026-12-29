@@ -378,6 +378,8 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-29 [Ansible Galaxy ― 本番環境への侵入でコレクション配布を停止](posts/2026-12-29-ansible-galaxy-zero-day-import-worker-credential-access.md)
+- 2026-12-29 [通販詐欺キャンペーン ― 条件を満たす訪問者にだけ偽店舗を表示](posts/2026-12-29-cloaked-furniture-shopping-scam-checkpoint.md)
 - 2026-12-28 [Blackboard LMS ― SSOの設定不備により一部の顧客環境へ不正アクセス](posts/2026-12-28-blackboard-lms-sso-configuration-unauthorized-access.md)
 - 2026-12-28 [Vim ― テキストファイルを開くだけでコマンドが実行される脆弱性を修正](posts/2026-12-28-vim-modeline-keycode-command-execution-cve-2026-160591.md)
 - 2026-12-28 [ZeroTier ― ゼロデイ脆弱性による不正アクセスを公表](posts/2026-12-28-zerotier-legacy-central-zero-day-controller-keys.md)
