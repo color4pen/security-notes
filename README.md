@@ -597,6 +597,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-29 [GROWI ― 利用者が自分のアカウントの制限を解除できる脆弱性を修正](posts/2026-12-29-growi-cve-2026-158844-invitation-api-missing-authorization.md)
+- 2026-12-29 [HaloPSA ― 未修正の自社運用サーバーで脆弱性の悪用を確認](posts/2026-12-29-halopsa-cve-2026-160777-halo2shell-exploited.md)
+- 2026-12-29 [mailcow ― SOGoの脆弱性を悪用する攻撃の報告を受け修正版を公開](posts/2026-12-29-mailcow-sogo-unauthenticated-file-read-exploited.md)
 - 2026-12-27 [Adminer ― ログイン画面から認証前にコードを実行できる欠陥を修正](posts/2026-12-27-adminer-ghsa-ppcf-545x-q33p-preauth-rce.md)
 - 2026-12-27 [NEC UNIVERGE SV9100 UC Suite ― 認証なしで情報取得やプログラム実行が可能に](posts/2026-12-27-nec-univerge-sv9100-uc-suite-cve-2026-113346-unauthenticated-access.md)
 - 2026-12-27 [PaperCut NG/MF ― インターネット公開サーバーへの悪用を開発元が公表](posts/2026-12-27-papercut-ng-mf-internet-facing-exploitation-unpatched.md)
