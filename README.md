@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-30 [IRIAM ― 配信モデル関連データなどが不正に取得](posts/2026-12-30-iriam-streaming-model-data-unauthorized-acquisition.md)
+- 2026-12-30 [シャープ「COCORO STORE」 ― 不正アクセスで顧客情報が流出](posts/2026-12-30-sharp-cocoro-store-form-data-leak.md)
+- 2026-12-30 [小学館 ― 不正アクセスで会員情報などの漏えいのおそれ](posts/2026-12-30-shogakukan-id-admin-credentials-leak.md)
+- 2026-12-30 [ソフマップ ― 委託先システムへの不正アクセスで顧客情報が漏えい](posts/2026-12-30-sofmap-pksha-faq-unauthorized-access-leak.md)
+- 2026-12-30 [トレジャー・ファクトリー ― ECサイトへの不正アクセスで個人情報漏えいのおそれ](posts/2026-12-30-treasure-factory-ec-payment-pages-tampered.md)
 - 2026-12-29 [コープさっぽろ ― 不正アクセスで給食利用者などの情報流出のおそれ](posts/2026-12-29-coop-sapporo-school-lunch-unauthorized-access-leak.md)
 - 2026-12-29 [海洋研究開発機構 ― 研究船などのサーバーへの不正アクセスで情報漏えい](posts/2026-12-29-jamstec-research-vessels-servers-data-leak.md)
 - 2026-12-29 [LINEヤフー ― LINE MUSICへの不正ログインでユーザー情報が閲覧](posts/2026-12-29-line-music-web-unauthorized-login.md)
