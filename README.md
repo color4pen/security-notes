@@ -383,6 +383,8 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-30 [UI-TARS ― 悪用中のMCPサーバー脆弱性、修正がnpmに届かず](posts/2026-12-30-bytedance-ui-tars-mcp-cve-2026-81735-exploited.md)
+- 2026-12-30 [Citrix Endpoint Management ― クラウドへの侵入で顧客データ流出](posts/2026-12-30-citrix-endpoint-management-cloud-apache-axis-data-breach.md)
 - 2026-12-29 [Ansible Galaxy ― 本番環境への侵入でコレクション配布を停止](posts/2026-12-29-ansible-galaxy-zero-day-import-worker-credential-access.md)
 - 2026-12-29 [通販詐欺キャンペーン ― 条件を満たす訪問者にだけ偽店舗を表示](posts/2026-12-29-cloaked-furniture-shopping-scam-checkpoint.md)
 - 2026-12-28 [Blackboard LMS ― SSOの設定不備により一部の顧客環境へ不正アクセス](posts/2026-12-28-blackboard-lms-sso-configuration-unauthorized-access.md)
