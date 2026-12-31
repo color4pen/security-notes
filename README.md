@@ -388,6 +388,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2026-12-31 [Citrix NetScaler ― 修正済みの認証回避が悪用](posts/2026-12-31-citrix-netscaler-cve-2026-19490-mass-exploitation-socradar.md)
+- 2026-12-31 [SynkLoader ― ITサポートを装う攻撃で情報窃取](posts/2026-12-31-synkloader-fake-it-support-azcopy-cloud-exfiltration.md)
+- 2026-12-31 [NIST ― 公開鍵暗号の移行日程を前倒し](posts/2026-12-31-us-agencies-nist-accelerated-post-quantum-cryptography-migration.md)
 - 2026-12-30 [UI-TARS ― 悪用中のMCPサーバー脆弱性、修正がnpmに届かず](posts/2026-12-30-bytedance-ui-tars-mcp-cve-2026-81735-exploited.md)
 - 2026-12-30 [Citrix Endpoint Management ― クラウドへの侵入で顧客データ流出](posts/2026-12-30-citrix-endpoint-management-cloud-apache-axis-data-breach.md)
 - 2026-12-29 [Ansible Galaxy ― 本番環境への侵入でコレクション配布を停止](posts/2026-12-29-ansible-galaxy-zero-day-import-worker-credential-access.md)
