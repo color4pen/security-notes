@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2026-12-31 [ベル少額短期保険 ― 不正アクセスで契約者情報の漏えいのおそれ](posts/2026-12-31-bell-shotan-web-application-insurance-data-leak.md)
+- 2026-12-31 [JB本四高速 ― 非常時の情報共有システムから個人情報が流出](posts/2026-12-31-jb-honshi-emergency-information-system-data-leak.md)
+- 2026-12-31 [マツダ ― 社内認証システムへの不正アクセスで従業員情報漏えいのおそれ](posts/2026-12-31-mazda-internal-auth-system-account-data-leak.md)
+- 2026-12-31 [TOKIUM ― 請求書アップロードサイトから取引先情報が漏えい](posts/2026-12-31-tokium-invoice-upload-site-access-control-leak.md)
+- 2026-12-31 [バリューブックス ― 業務システムへの不正アクセスで注文者情報が漏えい](posts/2026-12-31-valuebooks-sales-system-customer-data-leak.md)
 - 2026-12-30 [IRIAM ― 配信モデル関連データなどが不正に取得](posts/2026-12-30-iriam-streaming-model-data-unauthorized-acquisition.md)
 - 2026-12-30 [シャープ「COCORO STORE」 ― 不正アクセスで顧客情報が流出](posts/2026-12-30-sharp-cocoro-store-form-data-leak.md)
 - 2026-12-30 [小学館 ― 不正アクセスで会員情報などの漏えいのおそれ](posts/2026-12-30-shogakukan-id-admin-credentials-leak.md)
