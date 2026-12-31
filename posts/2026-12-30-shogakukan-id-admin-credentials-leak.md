@@ -1,9 +1,9 @@
 ---
 title: "小学館 ― 不正アクセスで会員情報などの漏えいのおそれ"
 date: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 region: domestic
-status: ongoing
+status: concluded
 issue: 348
 tags: [小学館, 小学館ID, 不正アクセス, 個人情報漏えい, 認証情報, 管理アカウント, 共通ID, サービス停止]
 description: "小学館は2026年12月29日、第三者が不正に取得した管理者の認証情報でサーバーに侵入し、小学館IDと関連サービスの約228万人（推計）のメールアドレスや氏名、購入・配送情報などが漏えいしたおそれがあると発表した。"
@@ -18,6 +18,10 @@ description: "小学館は2026年12月29日、第三者が不正に取得した�
 - 小学館は2026年12月29日、第三者が不正に取得した管理者の認証情報を使ってサーバーに侵入し、「小学館ID」をはじめとする複数の関連システムに不正アクセスが及んでいたと発表した（[小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf)）。
 - 影響を受けた可能性のある顧客は約228万人と推計されているが、これは調査段階の概算で、実際に情報が漏えいした人数ではない（[小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf)）。
 - 小学館IDは安全対策と検証を経て再開している。クレジットカード情報の漏えいはなく、発表時点で具体的な二次被害も確認されていない（[小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf)）。
+
+### わかったこと
+
+- 【2026-12-31追記】原因（不正に取得された管理者の認証情報によるサーバーへの侵入）と件数（約228万人の推計）が公式に公表されているため、追跡を終了。未判明の点は「わかっていないこと」のとおり（[小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf)）。
 
 ### わかっていないこと
 
@@ -47,6 +51,7 @@ description: "小学館は2026年12月29日、第三者が不正に取得した�
 | 2026-12-25 | 小学館が利用するシステムで不審なアクセスを確認し、調査を開始。同日から小学館IDと一部関連サービスを停止 | [小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf) |
 | 2026-12-29（公表まで） | 不正アクセスを確認したシステムへのアクセスを遮断し、管理者認証情報の変更、アクセス制限の強化、影響を受けたサーバーの再構築を実施。小学館IDを再開 | [小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf) |
 | 2026-12-29 | 不正アクセスと個人情報漏えいのおそれを公表 | [小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf) |
+| 2026-12-31 | 原因と件数が公式に公表されているため、追跡を終了（【2026-12-31追記】） | [小学館](https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf) |
 
 ## 発表内容の整理（被害の範囲、対象サービス、利用者への案内）
 
