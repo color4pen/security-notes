@@ -612,6 +612,9 @@
 公開日の新しい順。
 
 <!-- posts:vuln:start -->
+- 2026-12-31 [GLPI ― 本体とプラグインの脆弱性が悪用確認リストに追加](posts/2026-12-31-glpi-cve-2020-15175-genericobject-cve-2026-52728-kev.md)
+- 2026-12-31 [UniFi OS ― Ubiquitiが認証回避などの脆弱性を修正](posts/2026-12-31-ubiquiti-unifi-os-sab-075-auth-bypass.md)
+- 2026-12-31 [VMware vCenter ― コマンド実行の脆弱性について悪用を確認](posts/2026-12-31-vmware-vcenter-cve-2026-149566-sendmail-command-injection-kev.md)
 - 2026-12-29 [GROWI ― 利用者が自分のアカウントの制限を解除できる脆弱性を修正](posts/2026-12-29-growi-cve-2026-158844-invitation-api-missing-authorization.md)
 - 2026-12-29 [HaloPSA ― 未修正の自社運用サーバーで脆弱性の悪用を確認](posts/2026-12-29-halopsa-cve-2026-160777-halo2shell-exploited.md)
 - 2026-12-29 [mailcow ― SOGoの脆弱性を悪用する攻撃の報告を受け修正版を公開](posts/2026-12-29-mailcow-sogo-unauthenticated-file-read-exploited.md)
