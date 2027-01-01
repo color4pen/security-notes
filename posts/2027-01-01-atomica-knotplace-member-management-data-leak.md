@@ -3,7 +3,7 @@ title: "ATOMica ― 会員管理システムknotPLACEに不正アクセス"
 date: 2027-01-01
 updated: 2027-01-01
 region: domestic
-status: ongoing
+status: concluded
 issue: 355
 tags: [ATOMica, knotPLACE, 不正アクセス, 個人情報漏えい, 委託先, 脆弱性, 設定不備, SaaS]
 description: "ATOMicaは2026年12月31日、アプリケーションの脆弱性悪用などにより、コワーキングスペース会員8,802件分の会員情報や契約情報が漏えいした、またはその可能性があると発表した。山形県とさくらインターネットの施設も影響を受けている。"
@@ -18,6 +18,10 @@ description: "ATOMicaは2026年12月31日、アプリケーションの脆弱性
 - ATOMicaは2026年12月31日、会員・契約管理システム「knotPLACE」が第三者の不正アクセスを受け、8,802件（ユーザー数）の情報が漏えいした、または漏えいした可能性があると発表した。件数は変わる可能性がある（[ATOMica](https://atomica.co.jp/news/wxwrii5d16a)、2026年12月31日）。
 - ATOMicaは、一部アプリケーションの脆弱性が悪用されたことに加え、プロフィール画像などの保存場所にアクセス設定の不備があったとしている（[ATOMica](https://atomica.co.jp/news/wxwrii5d16a)、2026年12月31日）。
 - 山形県のYOZANイノベーションセンターと、さくらインターネットのBlooming Campでも影響が公表された。さくらインターネットは、2026年12月17日にプロフィール画像117件が第三者に取得されていたと発表した（[山形県](https://www.pref.yamagata.jp/documents/55945/20261231_pressrelease_yozan.pdf)、[さくらインターネット](https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/)、2026年12月31日）。
+
+### わかったこと
+
+- 【2027-01-01追記】原因（一部アプリケーションの脆弱性の悪用と、プロフィール画像などの保存場所のアクセス設定の不備）と件数（漏えいした、またはその可能性があるユーザー8,802件）が公式に公表されているため、追跡を終了。未判明の点は「わかっていないこと」のとおり（[ATOMica](https://atomica.co.jp/news/wxwrii5d16a)）。
 
 ### わかっていないこと
 
@@ -55,6 +59,7 @@ description: "ATOMicaは2026年12月31日、アプリケーションの脆弱性
 | 2026-12-30 | ATOMicaが外部のセキュリティ専門機関にフォレンジック調査を依頼し、警視庁と所轄警察署に相談 | [ATOMica](https://atomica.co.jp/news/wxwrii5d16a) |
 | 2026-12-30 | さくらインターネットがATOMicaから影響の可能性について報告を受け、Blooming Camp会員向けSlackで告知 | [さくらインターネット](https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/) |
 | 2026-12-31 | ATOMica、山形県、さくらインターネットがそれぞれ公表 | [ATOMica](https://atomica.co.jp/news/wxwrii5d16a)、[山形県](https://www.pref.yamagata.jp/documents/55945/20261231_pressrelease_yozan.pdf)、[さくらインターネット](https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/) |
+| 2027-01-01 | 原因（一部アプリケーションの脆弱性の悪用と、プロフィール画像などの保存場所のアクセス設定の不備）と件数（漏えいした、またはその可能性があるユーザー8,802件）が公式に公表されているため、追跡を終了。未判明の点は「わかっていないこと」のとおり（【2027-01-01追記】） | [ATOMica](https://atomica.co.jp/news/wxwrii5d16a) |
 
 ## 発表内容の整理（被害の範囲、対象サービス、利用者への案内）
 
