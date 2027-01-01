@@ -11,6 +11,8 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2027-01-01 [ATOMica ― 会員管理システムknotPLACEに不正アクセス](posts/2027-01-01-atomica-knotplace-member-management-data-leak.md)
+- 2027-01-01 [プエンテ ― 複数のWebサービスに不正アクセス](posts/2027-01-01-puente-web-services-permission-unauthorized-access.md)
 - 2026-12-31 [ベル少額短期保険 ― 不正アクセスで契約者情報の漏えいのおそれ](posts/2026-12-31-bell-shotan-web-application-insurance-data-leak.md)
 - 2026-12-31 [JB本四高速 ― 非常時の情報共有システムから個人情報が流出](posts/2026-12-31-jb-honshi-emergency-information-system-data-leak.md)
 - 2026-12-31 [マツダ ― 社内認証システムへの不正アクセスで従業員情報漏えいのおそれ](posts/2026-12-31-mazda-internal-auth-system-account-data-leak.md)
