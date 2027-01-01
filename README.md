@@ -390,6 +390,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2027-01-01 [Bittensor ― 耐量子鍵への移行機能が悪用され暗号資産流出](posts/2027-01-01-bittensor-risc-zero-forged-proof-account-takeover.md)
+- 2027-01-01 [d0wnp0ur ― 公開コードを組み込んだiOS 27攻撃を確認](posts/2027-01-01-d0wnp0ur-ios-27-safari-exploit-kit.md)
+- 2027-01-01 [EtherHiding ― Unit 42がブロックチェーンC2の追跡手法を公開](posts/2027-01-01-etherhiding-unit42-blockchain-c2-threat-hunting.md)
 - 2026-12-31 [Citrix NetScaler ― 修正済みの認証回避が悪用](posts/2026-12-31-citrix-netscaler-cve-2026-19490-mass-exploitation-socradar.md)
 - 2026-12-31 [SynkLoader ― ITサポートを装う攻撃で情報窃取](posts/2026-12-31-synkloader-fake-it-support-azcopy-cloud-exfiltration.md)
 - 2026-12-31 [NIST ― 公開鍵暗号の移行日程を前倒し](posts/2026-12-31-us-agencies-nist-accelerated-post-quantum-cryptography-migration.md)
