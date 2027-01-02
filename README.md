@@ -395,6 +395,9 @@
 公開日の新しい順。
 
 <!-- posts:overseas:start -->
+- 2027-01-02 [Foxit ― 管理コンソールの侵害が電子署名サービスにも波及](posts/2027-01-02-foxit-admin-console-cross-tenant-entra-esign-breach.md)
+- 2027-01-02 [VIISP ― リトアニア電子政府の利用者情報が流出](posts/2027-01-02-lithuania-viisp-egovernment-data-breach.md)
+- 2027-01-02 [Nuclei ― 開発元のAIテストで署名付きテンプレートが改変](posts/2027-01-02-projectdiscovery-nuclei-ai-agent-supply-chain.md)
 - 2027-01-01 [Bittensor ― 耐量子鍵への移行機能が悪用され暗号資産流出](posts/2027-01-01-bittensor-risc-zero-forged-proof-account-takeover.md)
 - 2027-01-01 [d0wnp0ur ― 公開コードを組み込んだiOS 27攻撃を確認](posts/2027-01-01-d0wnp0ur-ios-27-safari-exploit-kit.md)
 - 2027-01-01 [EtherHiding ― Unit 42がブロックチェーンC2の追跡手法を公開](posts/2027-01-01-etherhiding-unit42-blockchain-c2-threat-hunting.md)
