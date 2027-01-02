@@ -11,6 +11,11 @@
 続報を追いながら更新する記事です。公開日の新しい順に並べます（サイトの一覧と同じ）。
 
 <!-- posts:domestic:start -->
+- 2027-01-02 [エアホスト ― AirHostへの不正アクセスで宿泊者情報が流出](posts/2027-01-02-airhost-online-checkin-guest-data-leak.md)
+- 2027-01-02 [出光興産 ― 問い合わせ管理システムへの不正アクセスでデータ削除](posts/2027-01-02-idemitsu-inquiry-system-unauthorized-access-data-deletion.md)
+- 2027-01-02 [WebARENA SuiteX ― 不正アクセスを受けサービス停止](posts/2027-01-02-nttpc-webarena-suitex-smileserver-unauthorized-access.md)
+- 2027-01-02 [リファスタ ― データベースへの不正アクセスで顧客情報が漏えい](posts/2027-01-02-refasta-database-customer-data-leak.md)
+- 2027-01-02 [JA全農長野 ― 燃料事業関連システムに不正アクセス](posts/2027-01-02-zennoh-nagano-fuel-system-unauthorized-access.md)
 - 2027-01-01 [ATOMica ― 会員管理システムknotPLACEに不正アクセス](posts/2027-01-01-atomica-knotplace-member-management-data-leak.md)
 - 2027-01-01 [プエンテ ― 複数のWebサービスに不正アクセス](posts/2027-01-01-puente-web-services-permission-unauthorized-access.md)
 - 2026-12-31 [ベル少額短期保険 ― 不正アクセスで契約者情報の漏えいのおそれ](posts/2026-12-31-bell-shotan-web-application-insurance-data-leak.md)
